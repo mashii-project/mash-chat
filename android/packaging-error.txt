@@ -1,0 +1,1105 @@
+Initialized native services in: C:\Users\Administrator\.gradle\native
+Initialized jansi services in: C:\Users\Administrator\.gradle\native
+
+Welcome to Gradle 9.3.1!
+
+Here are the highlights of this release:
+ - Test reporting improvements
+ - Error and warning improvements
+ - Build authoring improvements
+
+For more details see https://docs.gradle.org/9.3.1/release-notes.html
+
+Found daemon DaemonInfo{pid=4656, address=[9212ad88-0845-45c4-b1ab-e18c29079557 port:59927, addresses:[/127.0.0.1]], state=Idle, lastBusy=1793872409410, context=DefaultDaemonContext[uid=b6e915bc-082f-4a47-b5fc-3195ccbc7ae3,javaHome=C:\Program Files\Android\Android Studio\jbr,javaVersion=25,javaVendor=JetBrains s.r.o.,daemonRegistryDir=C:\Users\Administrator\.gradle\daemon,pid=4656,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=512m,-Xmx1536m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+JVM is incompatible.
+Wanted: DaemonRequestContext{jvmCriteria=C:\jdk21 (no Daemon JVM specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=512m, -Xmx1536m, -Dfile.encoding=UTF-8, -Duser.country=US, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+Actual: DefaultDaemonContext[uid=b6e915bc-082f-4a47-b5fc-3195ccbc7ae3,javaHome=C:\Program Files\Android\Android Studio\jbr,javaVersion=25,javaVendor=JetBrains s.r.o.,daemonRegistryDir=C:\Users\Administrator\.gradle\daemon,pid=4656,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=512m,-Xmx1536m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+  Looking for a different daemon...
+The client will now receive all logging from the daemon (pid: 6888). The daemon log file: C:\Users\Administrator\.gradle\daemon\9.3.1\daemon-6888.out.log
+Starting 2nd build in daemon [uptime: 4 mins 14.453 secs, performance: 96%, GC rate: 0.01/s, heap usage: 52% of 1.5 GiB, non-heap usage: 63% of 512 MiB]
+Using 8 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Now considering [C:\Users\Administrator\fluffychat\android, C:\flutter\packages\flutter_tools\gradle] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Now considering [C:\flutter\packages\flutter_tools\gradle, C:\Users\Administrator\fluffychat\android] as hierarchies to watch
+
+> Configure project :gradle
+Evaluating project ':gradle' using build file 'C:\flutter\packages\flutter_tools\gradle\build.gradle.kts'.
+Resolved plugin [id: 'org.gradle.java-gradle-plugin']
+Resolved plugin [id: 'org.gradle.groovy']
+Resolved plugin [id: 'org.gradle.kotlin.kotlin-dsl', version: '6.4.2']
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '2.2.20']
+Build e795352e-14c2-43d3-9297-640564d7997f is started
+Using Kotlin Gradle Plugin gradle813 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+file or directory 'C:\flutter\packages\flutter_tools\gradle\src\main\java', not found
+Resolved plugin [id: 'dev.flutter.flutter-plugin-loader', version: '1.0.0']
+Resolved plugin [id: 'com.android.application', version: '8.11.1', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '2.2.20', apply: false]
+Resolve mutations for :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#244,Execution worker Thread 2,5,main]) started.
+:gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#244,Execution worker Thread 2,5,main]) started.
+
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':gradle:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :gradle:compileKotlin (Thread[#244,Execution worker Thread 2,5,main]) started.
+:gradle:compileKotlin (Thread[#244,Execution worker Thread 2,5,main]) started.
+
+> Task :gradle:compileKotlin UP-TO-DATE
+Caching disabled for task ':gradle:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':gradle:compileKotlin' as it is up-to-date.
+Resolve mutations for :gradle:compileJava (Thread[#244,Execution worker Thread 2,5,main]) started.
+:gradle:compileJava (Thread[#244,Execution worker Thread 2,5,main]) started.
+
+> Task :gradle:compileJava NO-SOURCE
+Skipping task ':gradle:compileJava' as it has no source files and no previous output files.
+Resolve mutations for :gradle:compileGroovy (Thread[#244,Execution worker Thread 2,5,main]) started.
+:gradle:compileGroovy (Thread[#244,Execution worker Thread 2,5,main]) started.
+
+> Task :gradle:compileGroovy NO-SOURCE
+Skipping task ':gradle:compileGroovy' as it has no source files and no previous output files.
+Resolve mutations for :gradle:pluginDescriptors (Thread[#245,Execution worker Thread 3,5,main]) started.
+:gradle:pluginDescriptors (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':gradle:pluginDescriptors' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle:pluginDescriptors' as it is up-to-date.
+Resolve mutations for :gradle:processResources (Thread[#245,Execution worker Thread 3,5,main]) started.
+:gradle:processResources (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:processResources UP-TO-DATE
+Caching disabled for task ':gradle:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle:processResources' as it is up-to-date.
+Resolve mutations for :gradle:classes (Thread[#245,Execution worker Thread 3,5,main]) started.
+:gradle:classes (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:classes UP-TO-DATE
+Skipping task ':gradle:classes' as it has no actions.
+Resolve mutations for :gradle:jar (Thread[#245,Execution worker Thread 3,5,main]) started.
+:gradle:jar (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:jar UP-TO-DATE
+Caching disabled for task ':gradle:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle:jar' as it is up-to-date.
+Settings evaluated using settings file 'C:\Users\Administrator\fluffychat\android\settings.gradle.kts'.
+Projects loaded. Root project using build file 'C:\Users\Administrator\fluffychat\android\build.gradle.kts'.
+Included projects: [root project 'android', project ':android_file_picker', project ':app', project ':audio_session', project ':connectivity_plus', project ':desktop_drop', project ':device_info_plus', project ':dynamic_color', project ':emoji_picker_flutter', project ':file_selector_android', project ':flutter_callkit_incoming', project ':flutter_foreground_task', project ':flutter_local_notifications', project ':flutter_new_badger', project ':flutter_plugin_android_lifecycle', project ':flutter_secure_storage', project ':flutter_shortcuts_new', project ':flutter_vodozemac', project ':flutter_web_auth_2', project ':flutter_webrtc', project ':geolocator_android', project ':image_picker_android', project ':integration_test', project ':jni', project ':jni_flutter', project ':just_audio', project ':light_compressor_v2', project ':livekit_client', project ':local_auth_android', project ':managed_configurations', project ':native_imaging', project ':package_info_plus', project ':pasteboard', project ':qr_code_scanner_plus', project ':receive_sharing_intent', project ':record_android', project ':share_plus', project ':shared_preferences_android', project ':unifiedpush_android', project ':url_launcher_android', project ':video_player_android', project ':wakelock_plus']
+
+> Configure project :app
+Evaluating project ':app' using build file 'C:\Users\Administrator\fluffychat\android\app\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application']
+Resolved plugin [id: 'dev.flutter.flutter-gradle-plugin']
+Using default execution profile
+Build ed9871d6-3230-4d11-bd2e-b920a0639181 is started
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Using Kotlin Gradle Plugin gradle813 variant
+Warning: Flutter support for your project's Android Gradle Plugin version (Android Gradle Plugin version 8.11.1) will soon be dropped. Please upgrade your Android Gradle Plugin version to a version of at least Android Gradle Plugin version 9.0.1 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's AGP version is typically defined in the plugins block of the `settings.gradle` file (C:\Users\Administrator\fluffychat\android/settings.gradle), by a plugin with the id of com.android.application. 
+If you don't see a plugins block, your project was likely created with an older template version. In this case it is most likely defined in the top-level build.gradle file (C:\Users\Administrator\fluffychat\android/build.gradle) by the following line in the dependencies block of the buildscript: "classpath 'com.android.tools.build:gradle:<version>'".
+
+Warning: Flutter support for your project's Kotlin version (2.2.20) will soon be dropped. Please upgrade your Kotlin version to a version of at least 2.3.20 soon.
+Alternatively, use the flag "--android-skip-build-dependency-validation" to bypass this check.
+
+Potential fix: Your project's KGP version is typically defined in the plugins block of the `settings.gradle` file (C:\Users\Administrator\fluffychat\android/settings.gradle), by a plugin with the id of org.jetbrains.kotlin.android. 
+If you don't see a plugins block, your project was likely created with an older template version, in which case it is most likely defined in the top-level build.gradle file (C:\Users\Administrator\fluffychat\android/build.gradle) by the ext.kotlin_version property.
+
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+
+> Configure project :
+Evaluating root project 'android' using build file 'C:\Users\Administrator\fluffychat\android\build.gradle.kts'.
+
+> Configure project :android_file_picker
+Evaluating project ':android_file_picker' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\android_file_picker-2.0.0\android\build.gradle.kts'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle813 variant
+
+> Configure project :audio_session
+Evaluating project ':audio_session' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\audio_session-0.2.4\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :connectivity_plus
+Evaluating project ':connectivity_plus' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\connectivity_plus-7.3.1\android\build.gradle'.
+Using default execution profile
+
+> Configure project :desktop_drop
+Evaluating project ':desktop_drop' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\desktop_drop-0.8.4\android\build.gradle'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle813 variant
+
+> Configure project :device_info_plus
+Evaluating project ':device_info_plus' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\device_info_plus-13.3.0\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :dynamic_color
+Evaluating project ':dynamic_color' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\dynamic_color-2.1.0\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :emoji_picker_flutter
+Evaluating project ':emoji_picker_flutter' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\emoji_picker_flutter-4.5.4\android\build.gradle'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle813 variant
+
+> Configure project :file_selector_android
+Evaluating project ':file_selector_android' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\file_selector_android-0.5.2+8\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :flutter_callkit_incoming
+Evaluating project ':flutter_callkit_incoming' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_callkit_incoming-3.1.6\android\build.gradle'.
+Resolved plugin [id: 'com.android.library']
+Resolved plugin [id: 'org.jetbrains.kotlin.android']
+Using default execution profile
+Using Kotlin Gradle Plugin gradle813 variant
+
+> Configure project :flutter_foreground_task
+Evaluating project ':flutter_foreground_task' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_foreground_task-11.0.3\android\build.gradle'.
+Using default execution profile
+
+> Configure project :flutter_local_notifications
+Evaluating project ':flutter_local_notifications' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-22.3.3\android\build.gradle'.
+Using default execution profile
+
+> Configure project :flutter_new_badger
+Evaluating project ':flutter_new_badger' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_new_badger-2.0.0\android\build.gradle'.
+Using default execution profile
+
+> Configure project :flutter_plugin_android_lifecycle
+Evaluating project ':flutter_plugin_android_lifecycle' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.35\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :flutter_secure_storage
+Evaluating project ':flutter_secure_storage' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_secure_storage-11.2.0\android\build.gradle'.
+Resolved plugin [id: 'com.android.library']
+Resolved plugin [id: 'jacoco']
+Using default execution profile
+
+> Configure project :flutter_shortcuts_new
+Evaluating project ':flutter_shortcuts_new' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_shortcuts_new-2.1.0\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :flutter_vodozemac
+Evaluating project ':flutter_vodozemac' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_vodozemac-0.8.1\android\build.gradle'.
+Using default execution profile
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :flutter_vodozemac:compileDebugAndroidTestKotlin
+
+> Configure project :flutter_web_auth_2
+Evaluating project ':flutter_web_auth_2' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_web_auth_2-5.1.0\android\build.gradle'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle813 variant
+
+> Configure project :flutter_webrtc
+Evaluating project ':flutter_webrtc' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_webrtc-1.6.3\android\build.gradle'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle813 variant
+
+> Configure project :geolocator_android
+Evaluating project ':geolocator_android' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\geolocator_android-5.1.1+1\android\build.gradle'.
+Using default execution profile
+
+> Configure project :image_picker_android
+Evaluating project ':image_picker_android' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+19\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :integration_test
+Evaluating project ':integration_test' using build file 'C:\flutter\packages\integration_test\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :jni
+Evaluating project ':jni' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\jni-1.0.0\android\build.gradle'.
+Using default execution profile
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+
+> Configure project :jni_flutter
+Evaluating project ':jni_flutter' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\jni_flutter-1.0.1\android\build.gradle'.
+Using default execution profile
+
+> Configure project :just_audio
+Evaluating project ':just_audio' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\just_audio-0.10.6\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :light_compressor_v2
+Evaluating project ':light_compressor_v2' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\light_compressor_v2-1.10.0\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :livekit_client
+Evaluating project ':livekit_client' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\livekit_client-2.13.2\android\build.gradle'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle813 variant
+
+> Configure project :local_auth_android
+Evaluating project ':local_auth_android' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\local_auth_android-2.0.9\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :managed_configurations
+Evaluating project ':managed_configurations' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\managed_configurations-1.2.0\android\build.gradle'.
+Using default execution profile
+
+> Configure project :native_imaging
+Evaluating project ':native_imaging' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\native_imaging-1.0.0\android\build.gradle'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle813 variant
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\Administrator\AppData\Local\Android\sdk
+
+> Configure project :package_info_plus
+Evaluating project ':package_info_plus' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\package_info_plus-10.2.2\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :pasteboard
+Evaluating project ':pasteboard' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\pasteboard-0.6.0\android\build.gradle'.
+Using default execution profile
+
+> Configure project :qr_code_scanner_plus
+Evaluating project ':qr_code_scanner_plus' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\qr_code_scanner_plus-2.3.2\android\build.gradle'.
+Using default execution profile
+
+> Configure project :receive_sharing_intent
+Evaluating project ':receive_sharing_intent' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\receive_sharing_intent-1.9.0\android\build.gradle'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :record_android
+Evaluating project ':record_android' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\record_android-2.1.2\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :share_plus
+Evaluating project ':share_plus' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\share_plus-13.3.1\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :shared_preferences_android
+Evaluating project ':shared_preferences_android' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.27\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :unifiedpush_android
+Evaluating project ':unifiedpush_android' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\unifiedpush_android-3.4.1\android\build.gradle'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle813 variant
+
+> Configure project :url_launcher_android
+Evaluating project ':url_launcher_android' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.32\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :video_player_android
+Evaluating project ':video_player_android' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\video_player_android-2.12.0\android\build.gradle.kts'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+
+> Configure project :wakelock_plus
+Evaluating project ':wakelock_plus' using build file 'C:\Users\Administrator\AppData\Local\Pub\Cache\hosted\pub.dev\wakelock_plus-1.8.0\android\build.gradle'.
+Resolved plugin [id: 'com.android.library']
+Using default execution profile
+All projects evaluated.
+Task path ':app:assembleRelease' matched project ':app'
+Task name matched 'assembleRelease'
+Selected primary task 'assembleRelease' from project :app
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugAndroidTestKotlin
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugKotlin
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileProfileKotlin
+WARNING: We recommend using a newer Android Gradle plugin to use compile SDK version 37.0
+
+This Android Gradle plugin (8.11.1) was tested up to compile SDK version 36.0.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compile SDK version 37.0.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compile SDK version 37.0 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=37.0
+to this project's gradle.properties.
+Tasks to be executed: [task ':app:ReleaseMinSdkCheck', task ':android_file_picker:preBuild', task ':android_file_picker:preReleaseBuild', task ':android_file_picker:mergeReleaseJniLibFolders', task ':android_file_picker:mergeReleaseNativeLibs', task ':android_file_picker:copyReleaseJniLibsProjectOnly', task ':app:validateCompileSdkVersion', task ':app:preBuild', task ':app:preReleaseBuild', task ':app:configureCMakeRelease[arm64-v8a]', task ':app:buildCMakeRelease[arm64-v8a]', task ':app:configureCMakeRelease[armeabi-v7a]', task ':app:buildCMakeRelease[armeabi-v7a]', task ':app:configureCMakeRelease[x86]', task ':app:buildCMakeRelease[x86]', task ':app:configureCMakeRelease[x86_64]', task ':app:buildCMakeRelease[x86_64]', task ':app:compileFlutterBuildRelease', task ':app:copyJniLibsflutterBuildRelease', task ':app:mergeReleaseJniLibFolders', task ':audio_session:preBuild', task ':audio_session:preReleaseBuild', task ':audio_session:mergeReleaseJniLibFolders', task ':audio_session:mergeReleaseNativeLibs', task ':audio_session:copyReleaseJniLibsProjectOnly', task ':connectivity_plus:preBuild', task ':connectivity_plus:preReleaseBuild', task ':connectivity_plus:mergeReleaseJniLibFolders', task ':connectivity_plus:mergeReleaseNativeLibs', task ':connectivity_plus:copyReleaseJniLibsProjectOnly', task ':desktop_drop:preBuild', task ':desktop_drop:preReleaseBuild', task ':desktop_drop:mergeReleaseJniLibFolders', task ':desktop_drop:mergeReleaseNativeLibs', task ':desktop_drop:copyReleaseJniLibsProjectOnly', task ':device_info_plus:preBuild', task ':device_info_plus:preReleaseBuild', task ':device_info_plus:mergeReleaseJniLibFolders', task ':device_info_plus:mergeReleaseNativeLibs', task ':device_info_plus:copyReleaseJniLibsProjectOnly', task ':dynamic_color:preBuild', task ':dynamic_color:preReleaseBuild', task ':dynamic_color:mergeReleaseJniLibFolders', task ':dynamic_color:mergeReleaseNativeLibs', task ':dynamic_color:copyReleaseJniLibsProjectOnly', task ':emoji_picker_flutter:preBuild', task ':emoji_picker_flutter:preReleaseBuild', task ':emoji_picker_flutter:mergeReleaseJniLibFolders', task ':emoji_picker_flutter:mergeReleaseNativeLibs', task ':emoji_picker_flutter:copyReleaseJniLibsProjectOnly', task ':file_selector_android:preBuild', task ':file_selector_android:preReleaseBuild', task ':file_selector_android:mergeReleaseJniLibFolders', task ':file_selector_android:mergeReleaseNativeLibs', task ':file_selector_android:copyReleaseJniLibsProjectOnly', task ':flutter_callkit_incoming:preBuild', task ':flutter_callkit_incoming:preReleaseBuild', task ':flutter_callkit_incoming:mergeReleaseJniLibFolders', task ':flutter_callkit_incoming:mergeReleaseNativeLibs', task ':flutter_callkit_incoming:copyReleaseJniLibsProjectOnly', task ':flutter_foreground_task:preBuild', task ':flutter_foreground_task:preReleaseBuild', task ':flutter_foreground_task:mergeReleaseJniLibFolders', task ':flutter_foreground_task:mergeReleaseNativeLibs', task ':flutter_foreground_task:copyReleaseJniLibsProjectOnly', task ':flutter_local_notifications:preBuild', task ':flutter_local_notifications:preReleaseBuild', task ':flutter_local_notifications:mergeReleaseJniLibFolders', task ':flutter_local_notifications:mergeReleaseNativeLibs', task ':flutter_local_notifications:copyReleaseJniLibsProjectOnly', task ':flutter_new_badger:preBuild', task ':flutter_new_badger:preReleaseBuild', task ':flutter_new_badger:mergeReleaseJniLibFolders', task ':flutter_new_badger:mergeReleaseNativeLibs', task ':flutter_new_badger:copyReleaseJniLibsProjectOnly', task ':flutter_plugin_android_lifecycle:preBuild', task ':flutter_plugin_android_lifecycle:preReleaseBuild', task ':flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders', task ':flutter_plugin_android_lifecycle:mergeReleaseNativeLibs', task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly', task ':flutter_secure_storage:preBuild', task ':flutter_secure_storage:preReleaseBuild', task ':flutter_secure_storage:mergeReleaseJniLibFolders', task ':flutter_secure_storage:mergeReleaseNativeLibs', task ':flutter_secure_storage:copyReleaseJniLibsProjectOnly', task ':flutter_shortcuts_new:preBuild', task ':flutter_shortcuts_new:preReleaseBuild', task ':flutter_shortcuts_new:mergeReleaseJniLibFolders', task ':flutter_shortcuts_new:mergeReleaseNativeLibs', task ':flutter_shortcuts_new:copyReleaseJniLibsProjectOnly', task ':flutter_vodozemac:cargokitCargoBuildFlutter_vodozemacRelease', task ':flutter_vodozemac:preBuild', task ':flutter_vodozemac:preReleaseBuild', task ':flutter_vodozemac:mergeReleaseJniLibFolders', task ':flutter_vodozemac:mergeReleaseNativeLibs', task ':flutter_vodozemac:copyReleaseJniLibsProjectOnly', task ':flutter_web_auth_2:preBuild', task ':flutter_web_auth_2:preReleaseBuild', task ':flutter_web_auth_2:mergeReleaseJniLibFolders', task ':flutter_web_auth_2:mergeReleaseNativeLibs', task ':flutter_web_auth_2:copyReleaseJniLibsProjectOnly', task ':flutter_webrtc:preBuild', task ':flutter_webrtc:preReleaseBuild', task ':flutter_webrtc:mergeReleaseJniLibFolders', task ':flutter_webrtc:mergeReleaseNativeLibs', task ':flutter_webrtc:copyReleaseJniLibsProjectOnly', task ':geolocator_android:preBuild', task ':geolocator_android:preReleaseBuild', task ':geolocator_android:mergeReleaseJniLibFolders', task ':geolocator_android:mergeReleaseNativeLibs', task ':geolocator_android:copyReleaseJniLibsProjectOnly', task ':image_picker_android:preBuild', task ':image_picker_android:preReleaseBuild', task ':image_picker_android:mergeReleaseJniLibFolders', task ':image_picker_android:mergeReleaseNativeLibs', task ':image_picker_android:copyReleaseJniLibsProjectOnly', task ':jni:preBuild', task ':jni:preReleaseBuild', task ':jni:configureCMakeRelWithDebInfo[arm64-v8a]', task ':jni:buildCMakeRelWithDebInfo[arm64-v8a]', task ':jni:configureCMakeRelWithDebInfo[armeabi-v7a]', task ':jni:buildCMakeRelWithDebInfo[armeabi-v7a]', task ':jni:configureCMakeRelWithDebInfo[x86]', task ':jni:buildCMakeRelWithDebInfo[x86]', task ':jni:configureCMakeRelWithDebInfo[x86_64]', task ':jni:buildCMakeRelWithDebInfo[x86_64]', task ':jni:mergeReleaseJniLibFolders', task ':jni:mergeReleaseNativeLibs', task ':jni:copyReleaseJniLibsProjectOnly', task ':jni_flutter:preBuild', task ':jni_flutter:preReleaseBuild', task ':jni_flutter:mergeReleaseJniLibFolders', task ':jni_flutter:mergeReleaseNativeLibs', task ':jni_flutter:copyReleaseJniLibsProjectOnly', task ':just_audio:preBuild', task ':just_audio:preReleaseBuild', task ':just_audio:mergeReleaseJniLibFolders', task ':just_audio:mergeReleaseNativeLibs', task ':just_audio:copyReleaseJniLibsProjectOnly', task ':light_compressor_v2:preBuild', task ':light_compressor_v2:preReleaseBuild', task ':light_compressor_v2:mergeReleaseJniLibFolders', task ':light_compressor_v2:mergeReleaseNativeLibs', task ':light_compressor_v2:copyReleaseJniLibsProjectOnly', task ':livekit_client:preBuild', task ':livekit_client:preReleaseBuild', task ':livekit_client:mergeReleaseJniLibFolders', task ':livekit_client:mergeReleaseNativeLibs', task ':livekit_client:copyReleaseJniLibsProjectOnly', task ':local_auth_android:preBuild', task ':local_auth_android:preReleaseBuild', task ':local_auth_android:mergeReleaseJniLibFolders', task ':local_auth_android:mergeReleaseNativeLibs', task ':local_auth_android:copyReleaseJniLibsProjectOnly', task ':managed_configurations:preBuild', task ':managed_configurations:preReleaseBuild', task ':managed_configurations:mergeReleaseJniLibFolders', task ':managed_configurations:mergeReleaseNativeLibs', task ':managed_configurations:copyReleaseJniLibsProjectOnly', task ':native_imaging:preBuild', task ':native_imaging:preReleaseBuild', task ':native_imaging:configureCMakeRelWithDebInfo[arm64-v8a]', task ':native_imaging:buildCMakeRelWithDebInfo[arm64-v8a]', task ':native_imaging:configureCMakeRelWithDebInfo[armeabi-v7a]', task ':native_imaging:buildCMakeRelWithDebInfo[armeabi-v7a]', task ':native_imaging:configureCMakeRelWithDebInfo[x86]', task ':native_imaging:buildCMakeRelWithDebInfo[x86]', task ':native_imaging:configureCMakeRelWithDebInfo[x86_64]', task ':native_imaging:buildCMakeRelWithDebInfo[x86_64]', task ':native_imaging:mergeReleaseJniLibFolders', task ':native_imaging:mergeReleaseNativeLibs', task ':native_imaging:copyReleaseJniLibsProjectOnly', task ':package_info_plus:preBuild', task ':package_info_plus:preReleaseBuild', task ':package_info_plus:mergeReleaseJniLibFolders', task ':package_info_plus:mergeReleaseNativeLibs', task ':package_info_plus:copyReleaseJniLibsProjectOnly', task ':pasteboard:preBuild', task ':pasteboard:preReleaseBuild', task ':pasteboard:mergeReleaseJniLibFolders', task ':pasteboard:mergeReleaseNativeLibs', task ':pasteboard:copyReleaseJniLibsProjectOnly', task ':qr_code_scanner_plus:preBuild', task ':qr_code_scanner_plus:preReleaseBuild', task ':qr_code_scanner_plus:mergeReleaseJniLibFolders', task ':qr_code_scanner_plus:mergeReleaseNativeLibs', task ':qr_code_scanner_plus:copyReleaseJniLibsProjectOnly', task ':receive_sharing_intent:preBuild', task ':receive_sharing_intent:preReleaseBuild', task ':receive_sharing_intent:mergeReleaseJniLibFolders', task ':receive_sharing_intent:mergeReleaseNativeLibs', task ':receive_sharing_intent:copyReleaseJniLibsProjectOnly', task ':record_android:preBuild', task ':record_android:preReleaseBuild', task ':record_android:mergeReleaseJniLibFolders', task ':record_android:mergeReleaseNativeLibs', task ':record_android:copyReleaseJniLibsProjectOnly', task ':share_plus:preBuild', task ':share_plus:preReleaseBuild', task ':share_plus:mergeReleaseJniLibFolders', task ':share_plus:mergeReleaseNativeLibs', task ':share_plus:copyReleaseJniLibsProjectOnly', task ':shared_preferences_android:preBuild', task ':shared_preferences_android:preReleaseBuild', task ':shared_preferences_android:mergeReleaseJniLibFolders', task ':shared_preferences_android:mergeReleaseNativeLibs', task ':shared_preferences_android:copyReleaseJniLibsProjectOnly', task ':unifiedpush_android:preBuild', task ':unifiedpush_android:preReleaseBuild', task ':unifiedpush_android:mergeReleaseJniLibFolders', task ':unifiedpush_android:mergeReleaseNativeLibs', task ':unifiedpush_android:copyReleaseJniLibsProjectOnly', task ':url_launcher_android:preBuild', task ':url_launcher_android:preReleaseBuild', task ':url_launcher_android:mergeReleaseJniLibFolders', task ':url_launcher_android:mergeReleaseNativeLibs', task ':url_launcher_android:copyReleaseJniLibsProjectOnly', task ':video_player_android:preBuild', task ':video_player_android:preReleaseBuild', task ':video_player_android:mergeReleaseJniLibFolders', task ':video_player_android:mergeReleaseNativeLibs', task ':video_player_android:copyReleaseJniLibsProjectOnly', task ':wakelock_plus:preBuild', task ':wakelock_plus:preReleaseBuild', task ':wakelock_plus:mergeReleaseJniLibFolders', task ':wakelock_plus:mergeReleaseNativeLibs', task ':wakelock_plus:copyReleaseJniLibsProjectOnly', task ':app:mergeReleaseNativeLibs', task ':app:stripReleaseDebugSymbols', task ':app:extractReleaseNativeSymbolTables', task ':app:mergeReleaseNativeDebugMetadata', task ':android_file_picker:prepareReleaseArtProfile', task ':audio_session:prepareReleaseArtProfile', task ':connectivity_plus:prepareReleaseArtProfile', task ':desktop_drop:prepareReleaseArtProfile', task ':device_info_plus:prepareReleaseArtProfile', task ':dynamic_color:prepareReleaseArtProfile', task ':emoji_picker_flutter:prepareReleaseArtProfile', task ':file_selector_android:prepareReleaseArtProfile', task ':flutter_callkit_incoming:prepareReleaseArtProfile', task ':flutter_foreground_task:prepareReleaseArtProfile', task ':flutter_local_notifications:prepareReleaseArtProfile', task ':flutter_new_badger:prepareReleaseArtProfile', task ':flutter_plugin_android_lifecycle:prepareReleaseArtProfile', task ':flutter_secure_storage:prepareReleaseArtProfile', task ':flutter_shortcuts_new:prepareReleaseArtProfile', task ':flutter_vodozemac:prepareReleaseArtProfile', task ':flutter_web_auth_2:prepareReleaseArtProfile', task ':flutter_webrtc:prepareReleaseArtProfile', task ':geolocator_android:prepareReleaseArtProfile', task ':image_picker_android:prepareReleaseArtProfile', task ':jni:prepareReleaseArtProfile', task ':jni_flutter:prepareReleaseArtProfile', task ':just_audio:prepareReleaseArtProfile', task ':light_compressor_v2:prepareReleaseArtProfile', task ':livekit_client:prepareReleaseArtProfile', task ':local_auth_android:prepareReleaseArtProfile', task ':managed_configurations:prepareReleaseArtProfile', task ':native_imaging:prepareReleaseArtProfile', task ':package_info_plus:prepareReleaseArtProfile', task ':pasteboard:prepareReleaseArtProfile', task ':qr_code_scanner_plus:prepareReleaseArtProfile', task ':receive_sharing_intent:prepareReleaseArtProfile', task ':record_android:prepareReleaseArtProfile', task ':share_plus:prepareReleaseArtProfile', task ':shared_preferences_android:prepareReleaseArtProfile', task ':unifiedpush_android:prepareReleaseArtProfile', task ':url_launcher_android:prepareReleaseArtProfile', task ':video_player_android:prepareReleaseArtProfile', task ':wakelock_plus:prepareReleaseArtProfile', task ':app:mergeReleaseArtProfile', task ':app:expandReleaseL8ArtProfileWildcards', task ':android_file_picker:checkKotlinGradlePluginConfigurationErrors', task ':android_file_picker:generateReleaseResValues', task ':android_file_picker:generateReleaseResources', task ':android_file_picker:packageReleaseResources', task ':android_file_picker:parseReleaseLocalResources', task ':android_file_picker:generateReleaseRFile', task ':android_file_picker:compileReleaseKotlin', task ':android_file_picker:javaPreCompileRelease', task ':android_file_picker:compileReleaseJavaWithJavac', task ':android_file_picker:mergeReleaseGeneratedProguardFiles', task ':android_file_picker:exportReleaseConsumerProguardFiles', task ':audio_session:checkKotlinGradlePluginConfigurationErrors', task ':audio_session:generateReleaseResValues', task ':audio_session:generateReleaseResources', task ':audio_session:packageReleaseResources', task ':audio_session:parseReleaseLocalResources', task ':audio_session:generateReleaseRFile', task ':audio_session:compileReleaseKotlin', task ':audio_session:javaPreCompileRelease', task ':audio_session:compileReleaseJavaWithJavac', task ':audio_session:bundleLibCompileToJarRelease', task ':just_audio:checkKotlinGradlePluginConfigurationErrors', task ':just_audio:generateReleaseResValues', task ':just_audio:generateReleaseResources', task ':just_audio:packageReleaseResources', task ':just_audio:parseReleaseLocalResources', task ':just_audio:generateReleaseRFile', task ':just_audio:compileReleaseKotlin', task ':just_audio:javaPreCompileRelease', task ':just_audio:compileReleaseJavaWithJavac', task ':just_audio:mergeReleaseGeneratedProguardFiles', task ':just_audio:exportReleaseConsumerProguardFiles', task ':audio_session:mergeReleaseGeneratedProguardFiles', task ':audio_session:exportReleaseConsumerProguardFiles', task ':connectivity_plus:checkKotlinGradlePluginConfigurationErrors', task ':connectivity_plus:generateReleaseResValues', task ':connectivity_plus:generateReleaseResources', task ':connectivity_plus:packageReleaseResources', task ':connectivity_plus:parseReleaseLocalResources', task ':connectivity_plus:generateReleaseRFile', task ':connectivity_plus:compileReleaseKotlin', task ':connectivity_plus:javaPreCompileRelease', task ':connectivity_plus:compileReleaseJavaWithJavac', task ':connectivity_plus:bundleLibCompileToJarRelease', task ':device_info_plus:checkKotlinGradlePluginConfigurationErrors', task ':device_info_plus:generateReleaseResValues', task ':device_info_plus:generateReleaseResources', task ':device_info_plus:packageReleaseResources', task ':device_info_plus:parseReleaseLocalResources', task ':device_info_plus:generateReleaseRFile', task ':device_info_plus:compileReleaseKotlin', task ':device_info_plus:javaPreCompileRelease', task ':device_info_plus:compileReleaseJavaWithJavac', task ':device_info_plus:bundleLibCompileToJarRelease', task ':flutter_webrtc:checkKotlinGradlePluginConfigurationErrors', task ':flutter_webrtc:generateReleaseResValues', task ':flutter_webrtc:generateReleaseResources', task ':flutter_webrtc:packageReleaseResources', task ':flutter_webrtc:parseReleaseLocalResources', task ':flutter_webrtc:generateReleaseRFile', task ':flutter_webrtc:compileReleaseKotlin', task ':flutter_webrtc:javaPreCompileRelease', task ':flutter_webrtc:compileReleaseJavaWithJavac', task ':flutter_webrtc:bundleLibCompileToJarRelease', task ':livekit_client:checkKotlinGradlePluginConfigurationErrors', task ':livekit_client:generateReleaseResValues', task ':livekit_client:generateReleaseResources', task ':livekit_client:packageReleaseResources', task ':livekit_client:parseReleaseLocalResources', task ':livekit_client:generateReleaseRFile', task ':livekit_client:compileReleaseKotlin', task ':livekit_client:javaPreCompileRelease', task ':livekit_client:compileReleaseJavaWithJavac', task ':livekit_client:mergeReleaseGeneratedProguardFiles', task ':livekit_client:exportReleaseConsumerProguardFiles', task ':connectivity_plus:mergeReleaseGeneratedProguardFiles', task ':connectivity_plus:exportReleaseConsumerProguardFiles', task ':desktop_drop:checkKotlinGradlePluginConfigurationErrors', task ':desktop_drop:generateReleaseResValues', task ':desktop_drop:generateReleaseResources', task ':desktop_drop:packageReleaseResources', task ':desktop_drop:parseReleaseLocalResources', task ':desktop_drop:generateReleaseRFile', task ':desktop_drop:compileReleaseKotlin', task ':desktop_drop:javaPreCompileRelease', task ':desktop_drop:compileReleaseJavaWithJavac', task ':desktop_drop:mergeReleaseGeneratedProguardFiles', task ':desktop_drop:exportReleaseConsumerProguardFiles', task ':device_info_plus:mergeReleaseGeneratedProguardFiles', task ':device_info_plus:exportReleaseConsumerProguardFiles', task ':dynamic_color:checkKotlinGradlePluginConfigurationErrors', task ':dynamic_color:generateReleaseResValues', task ':dynamic_color:generateReleaseResources', task ':dynamic_color:packageReleaseResources', task ':dynamic_color:parseReleaseLocalResources', task ':dynamic_color:generateReleaseRFile', task ':dynamic_color:compileReleaseKotlin', task ':dynamic_color:javaPreCompileRelease', task ':dynamic_color:compileReleaseJavaWithJavac', task ':dynamic_color:mergeReleaseGeneratedProguardFiles', task ':dynamic_color:exportReleaseConsumerProguardFiles', task ':emoji_picker_flutter:checkKotlinGradlePluginConfigurationErrors', task ':emoji_picker_flutter:generateReleaseResValues', task ':emoji_picker_flutter:generateReleaseResources', task ':emoji_picker_flutter:packageReleaseResources', task ':emoji_picker_flutter:parseReleaseLocalResources', task ':emoji_picker_flutter:generateReleaseRFile', task ':emoji_picker_flutter:compileReleaseKotlin', task ':emoji_picker_flutter:javaPreCompileRelease', task ':emoji_picker_flutter:compileReleaseJavaWithJavac', task ':emoji_picker_flutter:mergeReleaseGeneratedProguardFiles', task ':emoji_picker_flutter:exportReleaseConsumerProguardFiles', task ':file_selector_android:checkKotlinGradlePluginConfigurationErrors', task ':file_selector_android:generateReleaseResValues', task ':file_selector_android:generateReleaseResources', task ':file_selector_android:packageReleaseResources', task ':file_selector_android:parseReleaseLocalResources', task ':file_selector_android:generateReleaseRFile', task ':file_selector_android:compileReleaseKotlin', task ':file_selector_android:javaPreCompileRelease', task ':file_selector_android:compileReleaseJavaWithJavac', task ':file_selector_android:mergeReleaseGeneratedProguardFiles', task ':file_selector_android:exportReleaseConsumerProguardFiles', task ':flutter_callkit_incoming:checkKotlinGradlePluginConfigurationErrors', task ':flutter_callkit_incoming:generateReleaseResValues', task ':flutter_callkit_incoming:generateReleaseResources', task ':flutter_callkit_incoming:packageReleaseResources', task ':flutter_callkit_incoming:parseReleaseLocalResources', task ':flutter_callkit_incoming:generateReleaseRFile', task ':flutter_callkit_incoming:compileReleaseKotlin', task ':flutter_callkit_incoming:javaPreCompileRelease', task ':flutter_callkit_incoming:compileReleaseJavaWithJavac', task ':flutter_callkit_incoming:mergeReleaseGeneratedProguardFiles', task ':flutter_callkit_incoming:exportReleaseConsumerProguardFiles', task ':flutter_foreground_task:checkKotlinGradlePluginConfigurationErrors', task ':flutter_foreground_task:generateReleaseResValues', task ':flutter_foreground_task:generateReleaseResources', task ':flutter_foreground_task:packageReleaseResources', task ':flutter_foreground_task:parseReleaseLocalResources', task ':flutter_foreground_task:generateReleaseRFile', task ':flutter_foreground_task:compileReleaseKotlin', task ':flutter_foreground_task:javaPreCompileRelease', task ':flutter_foreground_task:compileReleaseJavaWithJavac', task ':flutter_foreground_task:mergeReleaseGeneratedProguardFiles', task ':flutter_foreground_task:exportReleaseConsumerProguardFiles', task ':flutter_local_notifications:checkKotlinGradlePluginConfigurationErrors', task ':flutter_local_notifications:generateReleaseResValues', task ':flutter_local_notifications:generateReleaseResources', task ':flutter_local_notifications:packageReleaseResources', task ':flutter_local_notifications:parseReleaseLocalResources', task ':flutter_local_notifications:generateReleaseRFile', task ':flutter_local_notifications:compileReleaseKotlin', task ':flutter_local_notifications:javaPreCompileRelease', task ':flutter_local_notifications:compileReleaseJavaWithJavac', task ':flutter_local_notifications:mergeReleaseGeneratedProguardFiles', task ':flutter_local_notifications:exportReleaseConsumerProguardFiles', task ':flutter_new_badger:checkKotlinGradlePluginConfigurationErrors', task ':flutter_new_badger:generateReleaseResValues', task ':flutter_new_badger:generateReleaseResources', task ':flutter_new_badger:packageReleaseResources', task ':flutter_new_badger:parseReleaseLocalResources', task ':flutter_new_badger:generateReleaseRFile', task ':flutter_new_badger:compileReleaseKotlin', task ':flutter_new_badger:javaPreCompileRelease', task ':flutter_new_badger:compileReleaseJavaWithJavac', task ':flutter_new_badger:mergeReleaseGeneratedProguardFiles', task ':flutter_new_badger:exportReleaseConsumerProguardFiles', task ':flutter_plugin_android_lifecycle:checkKotlinGradlePluginConfigurationErrors', task ':flutter_plugin_android_lifecycle:generateReleaseResValues', task ':flutter_plugin_android_lifecycle:generateReleaseResources', task ':flutter_plugin_android_lifecycle:packageReleaseResources', task ':flutter_plugin_android_lifecycle:parseReleaseLocalResources', task ':flutter_plugin_android_lifecycle:generateReleaseRFile', task ':flutter_plugin_android_lifecycle:compileReleaseKotlin', task ':flutter_plugin_android_lifecycle:javaPreCompileRelease', task ':flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac', task ':flutter_plugin_android_lifecycle:bundleLibCompileToJarRelease', task ':image_picker_android:checkKotlinGradlePluginConfigurationErrors', task ':image_picker_android:generateReleaseResValues', task ':image_picker_android:generateReleaseResources', task ':image_picker_android:packageReleaseResources', task ':image_picker_android:parseReleaseLocalResources', task ':image_picker_android:generateReleaseRFile', task ':image_picker_android:compileReleaseKotlin', task ':image_picker_android:javaPreCompileRelease', task ':image_picker_android:compileReleaseJavaWithJavac', task ':image_picker_android:mergeReleaseGeneratedProguardFiles', task ':image_picker_android:exportReleaseConsumerProguardFiles', task ':local_auth_android:checkKotlinGradlePluginConfigurationErrors', task ':local_auth_android:generateReleaseResValues', task ':local_auth_android:generateReleaseResources', task ':local_auth_android:packageReleaseResources', task ':local_auth_android:parseReleaseLocalResources', task ':local_auth_android:generateReleaseRFile', task ':local_auth_android:compileReleaseKotlin', task ':local_auth_android:javaPreCompileRelease', task ':local_auth_android:compileReleaseJavaWithJavac', task ':local_auth_android:mergeReleaseGeneratedProguardFiles', task ':local_auth_android:exportReleaseConsumerProguardFiles', task ':flutter_plugin_android_lifecycle:mergeReleaseGeneratedProguardFiles', task ':flutter_plugin_android_lifecycle:exportReleaseConsumerProguardFiles', task ':flutter_secure_storage:checkKotlinGradlePluginConfigurationErrors', task ':flutter_secure_storage:generateReleaseBuildConfig', task ':flutter_secure_storage:generateReleaseResValues', task ':flutter_secure_storage:generateReleaseResources', task ':flutter_secure_storage:packageReleaseResources', task ':flutter_secure_storage:parseReleaseLocalResources', task ':flutter_secure_storage:generateReleaseRFile', task ':flutter_secure_storage:compileReleaseKotlin', task ':flutter_secure_storage:javaPreCompileRelease', task ':flutter_secure_storage:compileReleaseJavaWithJavac', task ':flutter_secure_storage:mergeReleaseGeneratedProguardFiles', task ':flutter_secure_storage:exportReleaseConsumerProguardFiles', task ':flutter_shortcuts_new:checkKotlinGradlePluginConfigurationErrors', task ':flutter_shortcuts_new:generateReleaseResValues', task ':flutter_shortcuts_new:generateReleaseResources', task ':flutter_shortcuts_new:packageReleaseResources', task ':flutter_shortcuts_new:parseReleaseLocalResources', task ':flutter_shortcuts_new:generateReleaseRFile', task ':flutter_shortcuts_new:compileReleaseKotlin', task ':flutter_shortcuts_new:javaPreCompileRelease', task ':flutter_shortcuts_new:compileReleaseJavaWithJavac', task ':flutter_shortcuts_new:mergeReleaseGeneratedProguardFiles', task ':flutter_shortcuts_new:exportReleaseConsumerProguardFiles', task ':flutter_vodozemac:checkKotlinGradlePluginConfigurationErrors', task ':flutter_vodozemac:generateReleaseResValues', task ':flutter_vodozemac:generateReleaseResources', task ':flutter_vodozemac:packageReleaseResources', task ':flutter_vodozemac:parseReleaseLocalResources', task ':flutter_vodozemac:generateReleaseRFile', task ':flutter_vodozemac:compileReleaseKotlin', task ':flutter_vodozemac:javaPreCompileRelease', task ':flutter_vodozemac:compileReleaseJavaWithJavac', task ':flutter_vodozemac:mergeReleaseGeneratedProguardFiles', task ':flutter_vodozemac:exportReleaseConsumerProguardFiles', task ':flutter_web_auth_2:checkKotlinGradlePluginConfigurationErrors', task ':flutter_web_auth_2:generateReleaseResValues', task ':flutter_web_auth_2:generateReleaseResources', task ':flutter_web_auth_2:packageReleaseResources', task ':flutter_web_auth_2:parseReleaseLocalResources', task ':flutter_web_auth_2:generateReleaseRFile', task ':flutter_web_auth_2:compileReleaseKotlin', task ':flutter_web_auth_2:javaPreCompileRelease', task ':flutter_web_auth_2:compileReleaseJavaWithJavac', task ':flutter_web_auth_2:mergeReleaseGeneratedProguardFiles', task ':flutter_web_auth_2:exportReleaseConsumerProguardFiles', task ':flutter_webrtc:mergeReleaseGeneratedProguardFiles', task ':flutter_webrtc:exportReleaseConsumerProguardFiles', task ':geolocator_android:checkKotlinGradlePluginConfigurationErrors', task ':geolocator_android:generateReleaseResValues', task ':geolocator_android:generateReleaseResources', task ':geolocator_android:packageReleaseResources', task ':geolocator_android:parseReleaseLocalResources', task ':geolocator_android:generateReleaseRFile', task ':geolocator_android:compileReleaseKotlin', task ':geolocator_android:javaPreCompileRelease', task ':geolocator_android:compileReleaseJavaWithJavac', task ':geolocator_android:mergeReleaseGeneratedProguardFiles', task ':geolocator_android:exportReleaseConsumerProguardFiles', task ':jni:checkKotlinGradlePluginConfigurationErrors', task ':jni:generateReleaseResValues', task ':jni:generateReleaseResources', task ':jni:packageReleaseResources', task ':jni:parseReleaseLocalResources', task ':jni:generateReleaseRFile', task ':jni:compileReleaseKotlin', task ':jni:javaPreCompileRelease', task ':jni:compileReleaseJavaWithJavac', task ':jni:bundleLibCompileToJarRelease', task ':jni_flutter:checkKotlinGradlePluginConfigurationErrors', task ':jni_flutter:generateReleaseResValues', task ':jni_flutter:generateReleaseResources', task ':jni_flutter:packageReleaseResources', task ':jni_flutter:parseReleaseLocalResources', task ':jni_flutter:generateReleaseRFile', task ':jni_flutter:compileReleaseKotlin', task ':jni_flutter:javaPreCompileRelease', task ':jni_flutter:compileReleaseJavaWithJavac', task ':jni_flutter:mergeReleaseGeneratedProguardFiles', task ':jni_flutter:exportReleaseConsumerProguardFiles', task ':jni:mergeReleaseGeneratedProguardFiles', task ':jni:exportReleaseConsumerProguardFiles', task ':light_compressor_v2:checkKotlinGradlePluginConfigurationErrors', task ':light_compressor_v2:generateReleaseResValues', task ':light_compressor_v2:generateReleaseResources', task ':light_compressor_v2:packageReleaseResources', task ':light_compressor_v2:parseReleaseLocalResources', task ':light_compressor_v2:generateReleaseRFile', task ':light_compressor_v2:compileReleaseKotlin', task ':light_compressor_v2:javaPreCompileRelease', task ':light_compressor_v2:compileReleaseJavaWithJavac', task ':light_compressor_v2:mergeReleaseGeneratedProguardFiles', task ':light_compressor_v2:exportReleaseConsumerProguardFiles', task ':managed_configurations:checkKotlinGradlePluginConfigurationErrors', task ':managed_configurations:generateReleaseResValues', task ':managed_configurations:generateReleaseResources', task ':managed_configurations:packageReleaseResources', task ':managed_configurations:parseReleaseLocalResources', task ':managed_configurations:generateReleaseRFile', task ':managed_configurations:compileReleaseKotlin', task ':managed_configurations:javaPreCompileRelease', task ':managed_configurations:compileReleaseJavaWithJavac', task ':managed_configurations:mergeReleaseGeneratedProguardFiles', task ':managed_configurations:exportReleaseConsumerProguardFiles', task ':native_imaging:checkKotlinGradlePluginConfigurationErrors', task ':native_imaging:generateReleaseResValues', task ':native_imaging:generateReleaseResources', task ':native_imaging:packageReleaseResources', task ':native_imaging:parseReleaseLocalResources', task ':native_imaging:generateReleaseRFile', task ':native_imaging:compileReleaseKotlin', task ':native_imaging:javaPreCompileRelease', task ':native_imaging:compileReleaseJavaWithJavac', task ':native_imaging:mergeReleaseGeneratedProguardFiles', task ':native_imaging:exportReleaseConsumerProguardFiles', task ':package_info_plus:checkKotlinGradlePluginConfigurationErrors', task ':package_info_plus:generateReleaseResValues', task ':package_info_plus:generateReleaseResources', task ':package_info_plus:packageReleaseResources', task ':package_info_plus:parseReleaseLocalResources', task ':package_info_plus:generateReleaseRFile', task ':package_info_plus:compileReleaseKotlin', task ':package_info_plus:javaPreCompileRelease', task ':package_info_plus:compileReleaseJavaWithJavac', task ':package_info_plus:bundleLibCompileToJarRelease', task ':wakelock_plus:checkKotlinGradlePluginConfigurationErrors', task ':wakelock_plus:generateReleaseResValues', task ':wakelock_plus:generateReleaseResources', task ':wakelock_plus:packageReleaseResources', task ':wakelock_plus:parseReleaseLocalResources', task ':wakelock_plus:generateReleaseRFile', task ':wakelock_plus:compileReleaseKotlin', task ':wakelock_plus:javaPreCompileRelease', task ':wakelock_plus:compileReleaseJavaWithJavac', task ':wakelock_plus:mergeReleaseGeneratedProguardFiles', task ':wakelock_plus:exportReleaseConsumerProguardFiles', task ':package_info_plus:mergeReleaseGeneratedProguardFiles', task ':package_info_plus:exportReleaseConsumerProguardFiles', task ':pasteboard:checkKotlinGradlePluginConfigurationErrors', task ':pasteboard:generateReleaseResValues', task ':pasteboard:generateReleaseResources', task ':pasteboard:packageReleaseResources', task ':pasteboard:parseReleaseLocalResources', task ':pasteboard:generateReleaseRFile', task ':pasteboard:compileReleaseKotlin', task ':pasteboard:javaPreCompileRelease', task ':pasteboard:compileReleaseJavaWithJavac', task ':pasteboard:mergeReleaseGeneratedProguardFiles', task ':pasteboard:exportReleaseConsumerProguardFiles', task ':qr_code_scanner_plus:checkKotlinGradlePluginConfigurationErrors', task ':qr_code_scanner_plus:generateReleaseResValues', task ':qr_code_scanner_plus:generateReleaseResources', task ':qr_code_scanner_plus:packageReleaseResources', task ':qr_code_scanner_plus:parseReleaseLocalResources', task ':qr_code_scanner_plus:generateReleaseRFile', task ':qr_code_scanner_plus:compileReleaseKotlin', task ':qr_code_scanner_plus:javaPreCompileRelease', task ':qr_code_scanner_plus:compileReleaseJavaWithJavac', task ':qr_code_scanner_plus:mergeReleaseGeneratedProguardFiles', task ':qr_code_scanner_plus:exportReleaseConsumerProguardFiles', task ':receive_sharing_intent:checkKotlinGradlePluginConfigurationErrors', task ':receive_sharing_intent:generateReleaseResValues', task ':receive_sharing_intent:generateReleaseResources', task ':receive_sharing_intent:packageReleaseResources', task ':receive_sharing_intent:parseReleaseLocalResources', task ':receive_sharing_intent:generateReleaseRFile', task ':receive_sharing_intent:compileReleaseKotlin', task ':receive_sharing_intent:javaPreCompileRelease', task ':receive_sharing_intent:compileReleaseJavaWithJavac', task ':receive_sharing_intent:mergeReleaseGeneratedProguardFiles', task ':receive_sharing_intent:exportReleaseConsumerProguardFiles', task ':record_android:checkKotlinGradlePluginConfigurationErrors', task ':record_android:generateReleaseResValues', task ':record_android:generateReleaseResources', task ':record_android:packageReleaseResources', task ':record_android:parseReleaseLocalResources', task ':record_android:generateReleaseRFile', task ':record_android:compileReleaseKotlin', task ':record_android:javaPreCompileRelease', task ':record_android:compileReleaseJavaWithJavac', task ':record_android:mergeReleaseGeneratedProguardFiles', task ':record_android:exportReleaseConsumerProguardFiles', task ':share_plus:checkKotlinGradlePluginConfigurationErrors', task ':share_plus:generateReleaseResValues', task ':share_plus:generateReleaseResources', task ':share_plus:packageReleaseResources', task ':share_plus:parseReleaseLocalResources', task ':share_plus:generateReleaseRFile', task ':share_plus:compileReleaseKotlin', task ':share_plus:javaPreCompileRelease', task ':share_plus:compileReleaseJavaWithJavac', task ':share_plus:mergeReleaseGeneratedProguardFiles', task ':share_plus:exportReleaseConsumerProguardFiles', task ':shared_preferences_android:checkKotlinGradlePluginConfigurationErrors', task ':shared_preferences_android:generateReleaseResValues', task ':shared_preferences_android:generateReleaseResources', task ':shared_preferences_android:packageReleaseResources', task ':shared_preferences_android:parseReleaseLocalResources', task ':shared_preferences_android:generateReleaseRFile', task ':shared_preferences_android:compileReleaseKotlin', task ':shared_preferences_android:javaPreCompileRelease', task ':shared_preferences_android:compileReleaseJavaWithJavac', task ':shared_preferences_android:mergeReleaseGeneratedProguardFiles', task ':shared_preferences_android:exportReleaseConsumerProguardFiles', task ':unifiedpush_android:checkKotlinGradlePluginConfigurationErrors', task ':unifiedpush_android:generateReleaseResValues', task ':unifiedpush_android:generateReleaseResources', task ':unifiedpush_android:packageReleaseResources', task ':unifiedpush_android:parseReleaseLocalResources', task ':unifiedpush_android:generateReleaseRFile', task ':unifiedpush_android:compileReleaseKotlin', task ':unifiedpush_android:javaPreCompileRelease', task ':unifiedpush_android:compileReleaseJavaWithJavac', task ':unifiedpush_android:mergeReleaseGeneratedProguardFiles', task ':unifiedpush_android:exportReleaseConsumerProguardFiles', task ':url_launcher_android:checkKotlinGradlePluginConfigurationErrors', task ':url_launcher_android:generateReleaseBuildConfig', task ':url_launcher_android:generateReleaseResValues', task ':url_launcher_android:generateReleaseResources', task ':url_launcher_android:packageReleaseResources', task ':url_launcher_android:parseReleaseLocalResources', task ':url_launcher_android:generateReleaseRFile', task ':url_launcher_android:compileReleaseKotlin', task ':url_launcher_android:javaPreCompileRelease', task ':url_launcher_android:compileReleaseJavaWithJavac', task ':url_launcher_android:mergeReleaseGeneratedProguardFiles', task ':url_launcher_android:exportReleaseConsumerProguardFiles', task ':video_player_android:checkKotlinGradlePluginConfigurationErrors', task ':video_player_android:generateReleaseResValues', task ':video_player_android:generateReleaseResources', task ':video_player_android:packageReleaseResources', task ':video_player_android:parseReleaseLocalResources', task ':video_player_android:generateReleaseRFile', task ':video_player_android:compileReleaseKotlin', task ':video_player_android:javaPreCompileRelease', task ':video_player_android:compileReleaseJavaWithJavac', task ':video_player_android:mergeReleaseGeneratedProguardFiles', task ':video_player_android:exportReleaseConsumerProguardFiles', task ':android_file_picker:bundleLibCompileToJarRelease', task ':android_file_picker:bundleLibRuntimeToJarRelease', task ':app:buildKotlinToolingMetadata', task ':app:checkReleaseDuplicateClasses', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':android_file_picker:writeReleaseAarMetadata', task ':audio_session:writeReleaseAarMetadata', task ':connectivity_plus:writeReleaseAarMetadata', task ':desktop_drop:writeReleaseAarMetadata', task ':device_info_plus:writeReleaseAarMetadata', task ':dynamic_color:writeReleaseAarMetadata', task ':emoji_picker_flutter:writeReleaseAarMetadata', task ':file_selector_android:writeReleaseAarMetadata', task ':flutter_callkit_incoming:writeReleaseAarMetadata', task ':flutter_foreground_task:writeReleaseAarMetadata', task ':flutter_local_notifications:writeReleaseAarMetadata', task ':flutter_new_badger:writeReleaseAarMetadata', task ':flutter_plugin_android_lifecycle:writeReleaseAarMetadata', task ':flutter_secure_storage:writeReleaseAarMetadata', task ':flutter_shortcuts_new:writeReleaseAarMetadata', task ':flutter_vodozemac:writeReleaseAarMetadata', task ':flutter_web_auth_2:writeReleaseAarMetadata', task ':flutter_webrtc:writeReleaseAarMetadata', task ':geolocator_android:writeReleaseAarMetadata', task ':image_picker_android:writeReleaseAarMetadata', task ':jni:writeReleaseAarMetadata', task ':jni_flutter:writeReleaseAarMetadata', task ':just_audio:writeReleaseAarMetadata', task ':light_compressor_v2:writeReleaseAarMetadata', task ':livekit_client:writeReleaseAarMetadata', task ':local_auth_android:writeReleaseAarMetadata', task ':managed_configurations:writeReleaseAarMetadata', task ':native_imaging:writeReleaseAarMetadata', task ':package_info_plus:writeReleaseAarMetadata', task ':pasteboard:writeReleaseAarMetadata', task ':qr_code_scanner_plus:writeReleaseAarMetadata', task ':receive_sharing_intent:writeReleaseAarMetadata', task ':record_android:writeReleaseAarMetadata', task ':share_plus:writeReleaseAarMetadata', task ':shared_preferences_android:writeReleaseAarMetadata', task ':unifiedpush_android:writeReleaseAarMetadata', task ':url_launcher_android:writeReleaseAarMetadata', task ':video_player_android:writeReleaseAarMetadata', task ':wakelock_plus:writeReleaseAarMetadata', task ':app:checkReleaseAarMetadata', task ':app:cleanMergeReleaseAssets', task ':android_file_picker:mergeReleaseShaders', task ':android_file_picker:compileReleaseShaders', task ':android_file_picker:generateReleaseAssets', task ':android_file_picker:mergeReleaseAssets', task ':app:mergeReleaseShaders', task ':app:compileReleaseShaders', task ':app:generateReleaseAssets', task ':audio_session:mergeReleaseShaders', task ':audio_session:compileReleaseShaders', task ':audio_session:generateReleaseAssets', task ':audio_session:mergeReleaseAssets', task ':connectivity_plus:mergeReleaseShaders', task ':connectivity_plus:compileReleaseShaders', task ':connectivity_plus:generateReleaseAssets', task ':connectivity_plus:mergeReleaseAssets', task ':desktop_drop:mergeReleaseShaders', task ':desktop_drop:compileReleaseShaders', task ':desktop_drop:generateReleaseAssets', task ':desktop_drop:mergeReleaseAssets', task ':device_info_plus:mergeReleaseShaders', task ':device_info_plus:compileReleaseShaders', task ':device_info_plus:generateReleaseAssets', task ':device_info_plus:mergeReleaseAssets', task ':dynamic_color:mergeReleaseShaders', task ':dynamic_color:compileReleaseShaders', task ':dynamic_color:generateReleaseAssets', task ':dynamic_color:mergeReleaseAssets', task ':emoji_picker_flutter:mergeReleaseShaders', task ':emoji_picker_flutter:compileReleaseShaders', task ':emoji_picker_flutter:generateReleaseAssets', task ':emoji_picker_flutter:mergeReleaseAssets', task ':file_selector_android:mergeReleaseShaders', task ':file_selector_android:compileReleaseShaders', task ':file_selector_android:generateReleaseAssets', task ':file_selector_android:mergeReleaseAssets', task ':flutter_callkit_incoming:mergeReleaseShaders', task ':flutter_callkit_incoming:compileReleaseShaders', task ':flutter_callkit_incoming:generateReleaseAssets', task ':flutter_callkit_incoming:mergeReleaseAssets', task ':flutter_foreground_task:mergeReleaseShaders', task ':flutter_foreground_task:compileReleaseShaders', task ':flutter_foreground_task:generateReleaseAssets', task ':flutter_foreground_task:mergeReleaseAssets', task ':flutter_local_notifications:mergeReleaseShaders', task ':flutter_local_notifications:compileReleaseShaders', task ':flutter_local_notifications:generateReleaseAssets', task ':flutter_local_notifications:mergeReleaseAssets', task ':flutter_new_badger:mergeReleaseShaders', task ':flutter_new_badger:compileReleaseShaders', task ':flutter_new_badger:generateReleaseAssets', task ':flutter_new_badger:mergeReleaseAssets', task ':flutter_plugin_android_lifecycle:mergeReleaseShaders', task ':flutter_plugin_android_lifecycle:compileReleaseShaders', task ':flutter_plugin_android_lifecycle:generateReleaseAssets', task ':flutter_plugin_android_lifecycle:mergeReleaseAssets', task ':flutter_secure_storage:mergeReleaseShaders', task ':flutter_secure_storage:compileReleaseShaders', task ':flutter_secure_storage:generateReleaseAssets', task ':flutter_secure_storage:mergeReleaseAssets', task ':flutter_shortcuts_new:mergeReleaseShaders', task ':flutter_shortcuts_new:compileReleaseShaders', task ':flutter_shortcuts_new:generateReleaseAssets', task ':flutter_shortcuts_new:mergeReleaseAssets', task ':flutter_vodozemac:mergeReleaseShaders', task ':flutter_vodozemac:compileReleaseShaders', task ':flutter_vodozemac:generateReleaseAssets', task ':flutter_vodozemac:mergeReleaseAssets', task ':flutter_web_auth_2:mergeReleaseShaders', task ':flutter_web_auth_2:compileReleaseShaders', task ':flutter_web_auth_2:generateReleaseAssets', task ':flutter_web_auth_2:mergeReleaseAssets', task ':flutter_webrtc:mergeReleaseShaders', task ':flutter_webrtc:compileReleaseShaders', task ':flutter_webrtc:generateReleaseAssets', task ':flutter_webrtc:mergeReleaseAssets', task ':geolocator_android:mergeReleaseShaders', task ':geolocator_android:compileReleaseShaders', task ':geolocator_android:generateReleaseAssets', task ':geolocator_android:mergeReleaseAssets', task ':image_picker_android:mergeReleaseShaders', task ':image_picker_android:compileReleaseShaders', task ':image_picker_android:generateReleaseAssets', task ':image_picker_android:mergeReleaseAssets', task ':jni:mergeReleaseShaders', task ':jni:compileReleaseShaders', task ':jni:generateReleaseAssets', task ':jni:mergeReleaseAssets', task ':jni_flutter:mergeReleaseShaders', task ':jni_flutter:compileReleaseShaders', task ':jni_flutter:generateReleaseAssets', task ':jni_flutter:mergeReleaseAssets', task ':just_audio:mergeReleaseShaders', task ':just_audio:compileReleaseShaders', task ':just_audio:generateReleaseAssets', task ':just_audio:mergeReleaseAssets', task ':light_compressor_v2:mergeReleaseShaders', task ':light_compressor_v2:compileReleaseShaders', task ':light_compressor_v2:generateReleaseAssets', task ':light_compressor_v2:mergeReleaseAssets', task ':livekit_client:mergeReleaseShaders', task ':livekit_client:compileReleaseShaders', task ':livekit_client:generateReleaseAssets', task ':livekit_client:mergeReleaseAssets', task ':local_auth_android:mergeReleaseShaders', task ':local_auth_android:compileReleaseShaders', task ':local_auth_android:generateReleaseAssets', task ':local_auth_android:mergeReleaseAssets', task ':managed_configurations:mergeReleaseShaders', task ':managed_configurations:compileReleaseShaders', task ':managed_configurations:generateReleaseAssets', task ':managed_configurations:mergeReleaseAssets', task ':native_imaging:mergeReleaseShaders', task ':native_imaging:compileReleaseShaders', task ':native_imaging:generateReleaseAssets', task ':native_imaging:mergeReleaseAssets', task ':package_info_plus:mergeReleaseShaders', task ':package_info_plus:compileReleaseShaders', task ':package_info_plus:generateReleaseAssets', task ':package_info_plus:mergeReleaseAssets', task ':pasteboard:mergeReleaseShaders', task ':pasteboard:compileReleaseShaders', task ':pasteboard:generateReleaseAssets', task ':pasteboard:mergeReleaseAssets', task ':qr_code_scanner_plus:mergeReleaseShaders', task ':qr_code_scanner_plus:compileReleaseShaders', task ':qr_code_scanner_plus:generateReleaseAssets', task ':qr_code_scanner_plus:mergeReleaseAssets', task ':receive_sharing_intent:mergeReleaseShaders', task ':receive_sharing_intent:compileReleaseShaders', task ':receive_sharing_intent:generateReleaseAssets', task ':receive_sharing_intent:mergeReleaseAssets', task ':record_android:mergeReleaseShaders', task ':record_android:compileReleaseShaders', task ':record_android:generateReleaseAssets', task ':record_android:mergeReleaseAssets', task ':share_plus:mergeReleaseShaders', task ':share_plus:compileReleaseShaders', task ':share_plus:generateReleaseAssets', task ':share_plus:mergeReleaseAssets', task ':shared_preferences_android:mergeReleaseShaders', task ':shared_preferences_android:compileReleaseShaders', task ':shared_preferences_android:generateReleaseAssets', task ':shared_preferences_android:mergeReleaseAssets', task ':unifiedpush_android:mergeReleaseShaders', task ':unifiedpush_android:compileReleaseShaders', task ':unifiedpush_android:generateReleaseAssets', task ':unifiedpush_android:mergeReleaseAssets', task ':url_launcher_android:mergeReleaseShaders', task ':url_launcher_android:compileReleaseShaders', task ':url_launcher_android:generateReleaseAssets', task ':url_launcher_android:mergeReleaseAssets', task ':video_player_android:mergeReleaseShaders', task ':video_player_android:compileReleaseShaders', task ':video_player_android:generateReleaseAssets', task ':video_player_android:mergeReleaseAssets', task ':wakelock_plus:mergeReleaseShaders', task ':wakelock_plus:compileReleaseShaders', task ':wakelock_plus:generateReleaseAssets', task ':wakelock_plus:mergeReleaseAssets', task ':app:mergeReleaseAssets', task ':app:copyFlutterAssetsRelease', task ':app:generateReleaseResValues', task ':app:mapReleaseSourceSetPaths', task ':app:generateReleaseResources', task ':app:mergeReleaseResources', task ':app:packageReleaseResources', task ':app:parseReleaseLocalResources', task ':app:createReleaseCompatibleScreenManifests', task ':android_file_picker:extractDeepLinksRelease', task ':android_file_picker:processReleaseManifest', task ':app:extractDeepLinksRelease', task ':audio_session:extractDeepLinksRelease', task ':audio_session:processReleaseManifest', task ':connectivity_plus:extractDeepLinksRelease', task ':connectivity_plus:processReleaseManifest', task ':desktop_drop:extractDeepLinksRelease', task ':desktop_drop:processReleaseManifest', task ':device_info_plus:extractDeepLinksRelease', task ':device_info_plus:processReleaseManifest', task ':dynamic_color:extractDeepLinksRelease', task ':dynamic_color:processReleaseManifest', task ':emoji_picker_flutter:extractDeepLinksRelease', task ':emoji_picker_flutter:processReleaseManifest', task ':file_selector_android:extractDeepLinksRelease', task ':file_selector_android:processReleaseManifest', task ':flutter_callkit_incoming:extractDeepLinksRelease', task ':flutter_callkit_incoming:processReleaseManifest', task ':flutter_foreground_task:extractDeepLinksRelease', task ':flutter_foreground_task:processReleaseManifest', task ':flutter_local_notifications:extractDeepLinksRelease', task ':flutter_local_notifications:processReleaseManifest', task ':flutter_new_badger:extractDeepLinksRelease', task ':flutter_new_badger:processReleaseManifest', task ':flutter_plugin_android_lifecycle:extractDeepLinksRelease', task ':flutter_plugin_android_lifecycle:processReleaseManifest', task ':flutter_secure_storage:extractDeepLinksRelease', task ':flutter_secure_storage:processReleaseManifest', task ':flutter_shortcuts_new:extractDeepLinksRelease', task ':flutter_shortcuts_new:processReleaseManifest', task ':flutter_vodozemac:extractDeepLinksRelease', task ':flutter_vodozemac:processReleaseManifest', task ':flutter_web_auth_2:extractDeepLinksRelease', task ':flutter_web_auth_2:processReleaseManifest', task ':flutter_webrtc:extractDeepLinksRelease', task ':flutter_webrtc:processReleaseManifest', task ':geolocator_android:extractDeepLinksRelease', task ':geolocator_android:processReleaseManifest', task ':image_picker_android:extractDeepLinksRelease', task ':image_picker_android:processReleaseManifest', task ':jni:extractDeepLinksRelease', task ':jni:processReleaseManifest', task ':jni_flutter:extractDeepLinksRelease', task ':jni_flutter:processReleaseManifest', task ':just_audio:extractDeepLinksRelease', task ':just_audio:processReleaseManifest', task ':light_compressor_v2:extractDeepLinksRelease', task ':light_compressor_v2:processReleaseManifest', task ':livekit_client:extractDeepLinksRelease', task ':livekit_client:processReleaseManifest', task ':local_auth_android:extractDeepLinksRelease', task ':local_auth_android:processReleaseManifest', task ':managed_configurations:extractDeepLinksRelease', task ':managed_configurations:processReleaseManifest', task ':native_imaging:extractDeepLinksRelease', task ':native_imaging:processReleaseManifest', task ':package_info_plus:extractDeepLinksRelease', task ':package_info_plus:processReleaseManifest', task ':pasteboard:extractDeepLinksRelease', task ':pasteboard:processReleaseManifest', task ':qr_code_scanner_plus:extractDeepLinksRelease', task ':qr_code_scanner_plus:processReleaseManifest', task ':receive_sharing_intent:extractDeepLinksRelease', task ':receive_sharing_intent:processReleaseManifest', task ':record_android:extractDeepLinksRelease', task ':record_android:processReleaseManifest', task ':share_plus:extractDeepLinksRelease', task ':share_plus:processReleaseManifest', task ':shared_preferences_android:extractDeepLinksRelease', task ':shared_preferences_android:processReleaseManifest', task ':unifiedpush_android:extractDeepLinksRelease', task ':unifiedpush_android:processReleaseManifest', task ':url_launcher_android:extractDeepLinksRelease', task ':url_launcher_android:processReleaseManifest', task ':video_player_android:extractDeepLinksRelease', task ':video_player_android:processReleaseManifest', task ':wakelock_plus:extractDeepLinksRelease', task ':wakelock_plus:processReleaseManifest', task ':app:processReleaseMainManifest', task ':app:outputReleaseAppLinkSettings', task ':app:processReleaseManifest', task ':app:processReleaseManifestForPackage', task ':app:processReleaseResources', task ':desktop_drop:bundleLibCompileToJarRelease', task ':dynamic_color:bundleLibCompileToJarRelease', task ':emoji_picker_flutter:bundleLibCompileToJarRelease', task ':file_selector_android:bundleLibCompileToJarRelease', task ':flutter_callkit_incoming:bundleLibCompileToJarRelease', task ':flutter_foreground_task:bundleLibCompileToJarRelease', task ':flutter_local_notifications:bundleLibCompileToJarRelease', task ':flutter_new_badger:bundleLibCompileToJarRelease', task ':flutter_secure_storage:bundleLibCompileToJarRelease', task ':flutter_shortcuts_new:bundleLibCompileToJarRelease', task ':flutter_vodozemac:bundleLibCompileToJarRelease', task ':flutter_web_auth_2:bundleLibCompileToJarRelease', task ':geolocator_android:bundleLibCompileToJarRelease', task ':image_picker_android:bundleLibCompileToJarRelease', task ':jni_flutter:bundleLibCompileToJarRelease', task ':just_audio:bundleLibCompileToJarRelease', task ':light_compressor_v2:bundleLibCompileToJarRelease', task ':livekit_client:bundleLibCompileToJarRelease', task ':local_auth_android:bundleLibCompileToJarRelease', task ':managed_configurations:bundleLibCompileToJarRelease', task ':native_imaging:bundleLibCompileToJarRelease', task ':pasteboard:bundleLibCompileToJarRelease', task ':qr_code_scanner_plus:bundleLibCompileToJarRelease', task ':receive_sharing_intent:bundleLibCompileToJarRelease', task ':record_android:bundleLibCompileToJarRelease', task ':share_plus:bundleLibCompileToJarRelease', task ':shared_preferences_android:bundleLibCompileToJarRelease', task ':unifiedpush_android:bundleLibCompileToJarRelease', task ':url_launcher_android:bundleLibCompileToJarRelease', task ':video_player_android:bundleLibCompileToJarRelease', task ':wakelock_plus:bundleLibCompileToJarRelease', task ':app:compileReleaseKotlin', task ':app:javaPreCompileRelease', task ':app:compileReleaseJavaWithJavac', task ':audio_session:bundleLibRuntimeToJarRelease', task ':connectivity_plus:bundleLibRuntimeToJarRelease', task ':desktop_drop:bundleLibRuntimeToJarRelease', task ':device_info_plus:bundleLibRuntimeToJarRelease', task ':dynamic_color:bundleLibRuntimeToJarRelease', task ':emoji_picker_flutter:bundleLibRuntimeToJarRelease', task ':file_selector_android:bundleLibRuntimeToJarRelease', task ':flutter_callkit_incoming:bundleLibRuntimeToJarRelease', task ':flutter_foreground_task:bundleLibRuntimeToJarRelease', task ':flutter_local_notifications:bundleLibRuntimeToJarRelease', task ':flutter_new_badger:bundleLibRuntimeToJarRelease', task ':flutter_plugin_android_lifecycle:bundleLibRuntimeToJarRelease', task ':flutter_secure_storage:bundleLibRuntimeToJarRelease', task ':flutter_shortcuts_new:bundleLibRuntimeToJarRelease', task ':flutter_vodozemac:bundleLibRuntimeToJarRelease', task ':flutter_web_auth_2:bundleLibRuntimeToJarRelease', task ':flutter_webrtc:bundleLibRuntimeToJarRelease', task ':geolocator_android:bundleLibRuntimeToJarRelease', task ':image_picker_android:bundleLibRuntimeToJarRelease', task ':jni:bundleLibRuntimeToJarRelease', task ':jni_flutter:bundleLibRuntimeToJarRelease', task ':just_audio:bundleLibRuntimeToJarRelease', task ':light_compressor_v2:bundleLibRuntimeToJarRelease', task ':livekit_client:bundleLibRuntimeToJarRelease', task ':local_auth_android:bundleLibRuntimeToJarRelease', task ':managed_configurations:bundleLibRuntimeToJarRelease', task ':native_imaging:bundleLibRuntimeToJarRelease', task ':package_info_plus:bundleLibRuntimeToJarRelease', task ':pasteboard:bundleLibRuntimeToJarRelease', task ':qr_code_scanner_plus:bundleLibRuntimeToJarRelease', task ':receive_sharing_intent:bundleLibRuntimeToJarRelease', task ':record_android:bundleLibRuntimeToJarRelease', task ':share_plus:bundleLibRuntimeToJarRelease', task ':shared_preferences_android:bundleLibRuntimeToJarRelease', task ':unifiedpush_android:bundleLibRuntimeToJarRelease', task ':url_launcher_android:bundleLibRuntimeToJarRelease', task ':video_player_android:bundleLibRuntimeToJarRelease', task ':wakelock_plus:bundleLibRuntimeToJarRelease', task ':app:expandReleaseArtProfileWildcards', task ':app:extractProguardFiles', task ':app:mergeReleaseGeneratedProguardFiles', task ':android_file_picker:processReleaseJavaRes', task ':app:processReleaseJavaRes', task ':audio_session:processReleaseJavaRes', task ':connectivity_plus:processReleaseJavaRes', task ':desktop_drop:processReleaseJavaRes', task ':device_info_plus:processReleaseJavaRes', task ':dynamic_color:processReleaseJavaRes', task ':emoji_picker_flutter:processReleaseJavaRes', task ':file_selector_android:processReleaseJavaRes', task ':flutter_callkit_incoming:processReleaseJavaRes', task ':flutter_foreground_task:processReleaseJavaRes', task ':flutter_local_notifications:processReleaseJavaRes', task ':flutter_new_badger:processReleaseJavaRes', task ':flutter_plugin_android_lifecycle:processReleaseJavaRes', task ':flutter_secure_storage:processReleaseJavaRes', task ':flutter_shortcuts_new:processReleaseJavaRes', task ':flutter_vodozemac:processReleaseJavaRes', task ':flutter_web_auth_2:processReleaseJavaRes', task ':flutter_webrtc:processReleaseJavaRes', task ':geolocator_android:processReleaseJavaRes', task ':image_picker_android:processReleaseJavaRes', task ':jni:processReleaseJavaRes', task ':jni_flutter:processReleaseJavaRes', task ':just_audio:processReleaseJavaRes', task ':light_compressor_v2:processReleaseJavaRes', task ':livekit_client:processReleaseJavaRes', task ':local_auth_android:processReleaseJavaRes', task ':managed_configurations:processReleaseJavaRes', task ':native_imaging:processReleaseJavaRes', task ':package_info_plus:processReleaseJavaRes', task ':pasteboard:processReleaseJavaRes', task ':qr_code_scanner_plus:processReleaseJavaRes', task ':receive_sharing_intent:processReleaseJavaRes', task ':record_android:processReleaseJavaRes', task ':share_plus:processReleaseJavaRes', task ':shared_preferences_android:processReleaseJavaRes', task ':unifiedpush_android:processReleaseJavaRes', task ':url_launcher_android:processReleaseJavaRes', task ':video_player_android:processReleaseJavaRes', task ':wakelock_plus:processReleaseJavaRes', task ':app:mergeReleaseJavaResource', task ':app:mergeReleaseStartupProfile', task ':app:minifyReleaseWithR8', task ':app:l8DexDesugarLibRelease', task ':app:compileReleaseArtProfile', task ':app:compressReleaseAssets', task ':app:extractReleaseVersionControlInfo', task ':android_file_picker:extractProguardFiles', task ':android_file_picker:generateReleaseLintVitalModel', task ':android_file_picker:lintVitalAnalyzeRelease', task ':android_file_picker:prepareLintJarForPublish', task ':android_file_picker:createFullJarRelease', task ':android_file_picker:generateReleaseLintModel', task ':audio_session:createFullJarRelease', task ':audio_session:extractProguardFiles', task ':audio_session:generateReleaseLintModel', task ':audio_session:prepareLintJarForPublish', task ':connectivity_plus:createFullJarRelease', task ':connectivity_plus:extractProguardFiles', task ':connectivity_plus:generateReleaseLintModel', task ':connectivity_plus:prepareLintJarForPublish', task ':desktop_drop:createFullJarRelease', task ':desktop_drop:extractProguardFiles', task ':desktop_drop:generateReleaseLintModel', task ':desktop_drop:prepareLintJarForPublish', task ':device_info_plus:createFullJarRelease', task ':device_info_plus:extractProguardFiles', task ':device_info_plus:generateReleaseLintModel', task ':device_info_plus:prepareLintJarForPublish', task ':dynamic_color:createFullJarRelease', task ':dynamic_color:extractProguardFiles', task ':dynamic_color:generateReleaseLintModel', task ':dynamic_color:prepareLintJarForPublish', task ':emoji_picker_flutter:createFullJarRelease', task ':emoji_picker_flutter:extractProguardFiles', task ':emoji_picker_flutter:generateReleaseLintModel', task ':emoji_picker_flutter:prepareLintJarForPublish', task ':file_selector_android:createFullJarRelease', task ':file_selector_android:extractProguardFiles', task ':file_selector_android:generateReleaseLintModel', task ':file_selector_android:prepareLintJarForPublish', task ':flutter_callkit_incoming:createFullJarRelease', task ':flutter_callkit_incoming:extractProguardFiles', task ':flutter_callkit_incoming:generateReleaseLintModel', task ':flutter_callkit_incoming:prepareLintJarForPublish', task ':flutter_foreground_task:createFullJarRelease', task ':flutter_foreground_task:extractProguardFiles', task ':flutter_foreground_task:generateReleaseLintModel', task ':flutter_foreground_task:prepareLintJarForPublish', task ':flutter_local_notifications:createFullJarRelease', task ':flutter_local_notifications:extractProguardFiles', task ':flutter_local_notifications:generateReleaseLintModel', task ':flutter_local_notifications:prepareLintJarForPublish', task ':flutter_new_badger:createFullJarRelease', task ':flutter_new_badger:extractProguardFiles', task ':flutter_new_badger:generateReleaseLintModel', task ':flutter_new_badger:prepareLintJarForPublish', task ':flutter_plugin_android_lifecycle:createFullJarRelease', task ':flutter_plugin_android_lifecycle:extractProguardFiles', task ':flutter_plugin_android_lifecycle:generateReleaseLintModel', task ':flutter_plugin_android_lifecycle:prepareLintJarForPublish', task ':flutter_secure_storage:createFullJarRelease', task ':flutter_secure_storage:extractProguardFiles', task ':flutter_secure_storage:generateReleaseLintModel', task ':flutter_secure_storage:prepareLintJarForPublish', task ':flutter_shortcuts_new:createFullJarRelease', task ':flutter_shortcuts_new:extractProguardFiles', task ':flutter_shortcuts_new:generateReleaseLintModel', task ':flutter_shortcuts_new:prepareLintJarForPublish', task ':flutter_vodozemac:createFullJarRelease', task ':flutter_vodozemac:extractProguardFiles', task ':flutter_vodozemac:generateReleaseLintModel', task ':flutter_vodozemac:prepareLintJarForPublish', task ':flutter_web_auth_2:createFullJarRelease', task ':flutter_web_auth_2:extractProguardFiles', task ':flutter_web_auth_2:generateReleaseLintModel', task ':flutter_web_auth_2:prepareLintJarForPublish', task ':flutter_webrtc:createFullJarRelease', task ':flutter_webrtc:extractProguardFiles', task ':flutter_webrtc:generateReleaseLintModel', task ':flutter_webrtc:prepareLintJarForPublish', task ':geolocator_android:createFullJarRelease', task ':geolocator_android:extractProguardFiles', task ':geolocator_android:generateReleaseLintModel', task ':geolocator_android:prepareLintJarForPublish', task ':image_picker_android:createFullJarRelease', task ':image_picker_android:extractProguardFiles', task ':image_picker_android:generateReleaseLintModel', task ':image_picker_android:prepareLintJarForPublish', task ':jni:createFullJarRelease', task ':jni:extractProguardFiles', task ':jni:generateReleaseLintModel', task ':jni:prepareLintJarForPublish', task ':jni_flutter:createFullJarRelease', task ':jni_flutter:extractProguardFiles', task ':jni_flutter:generateReleaseLintModel', task ':jni_flutter:prepareLintJarForPublish', task ':just_audio:createFullJarRelease', task ':just_audio:extractProguardFiles', task ':just_audio:generateReleaseLintModel', task ':just_audio:prepareLintJarForPublish', task ':light_compressor_v2:createFullJarRelease', task ':light_compressor_v2:extractProguardFiles', task ':light_compressor_v2:generateReleaseLintModel', task ':light_compressor_v2:prepareLintJarForPublish', task ':livekit_client:createFullJarRelease', task ':livekit_client:extractProguardFiles', task ':livekit_client:generateReleaseLintModel', task ':livekit_client:prepareLintJarForPublish', task ':local_auth_android:createFullJarRelease', task ':local_auth_android:extractProguardFiles', task ':local_auth_android:generateReleaseLintModel', task ':local_auth_android:prepareLintJarForPublish', task ':managed_configurations:createFullJarRelease', task ':managed_configurations:extractProguardFiles', task ':managed_configurations:generateReleaseLintModel', task ':managed_configurations:prepareLintJarForPublish', task ':native_imaging:createFullJarRelease', task ':native_imaging:extractProguardFiles', task ':native_imaging:generateReleaseLintModel', task ':native_imaging:prepareLintJarForPublish', task ':package_info_plus:createFullJarRelease', task ':package_info_plus:extractProguardFiles', task ':package_info_plus:generateReleaseLintModel', task ':package_info_plus:prepareLintJarForPublish', task ':pasteboard:createFullJarRelease', task ':pasteboard:extractProguardFiles', task ':pasteboard:generateReleaseLintModel', task ':pasteboard:prepareLintJarForPublish', task ':qr_code_scanner_plus:createFullJarRelease', task ':qr_code_scanner_plus:extractProguardFiles', task ':qr_code_scanner_plus:generateReleaseLintModel', task ':qr_code_scanner_plus:prepareLintJarForPublish', task ':receive_sharing_intent:createFullJarRelease', task ':receive_sharing_intent:extractProguardFiles', task ':receive_sharing_intent:generateReleaseLintModel', task ':receive_sharing_intent:prepareLintJarForPublish', task ':record_android:createFullJarRelease', task ':record_android:extractProguardFiles', task ':record_android:generateReleaseLintModel', task ':record_android:prepareLintJarForPublish', task ':share_plus:createFullJarRelease', task ':share_plus:extractProguardFiles', task ':share_plus:generateReleaseLintModel', task ':share_plus:prepareLintJarForPublish', task ':shared_preferences_android:createFullJarRelease', task ':shared_preferences_android:extractProguardFiles', task ':shared_preferences_android:generateReleaseLintModel', task ':shared_preferences_android:prepareLintJarForPublish', task ':unifiedpush_android:createFullJarRelease', task ':unifiedpush_android:extractProguardFiles', task ':unifiedpush_android:generateReleaseLintModel', task ':unifiedpush_android:prepareLintJarForPublish', task ':url_launcher_android:createFullJarRelease', task ':url_launcher_android:extractProguardFiles', task ':url_launcher_android:generateReleaseLintModel', task ':url_launcher_android:prepareLintJarForPublish', task ':video_player_android:createFullJarRelease', task ':video_player_android:extractProguardFiles', task ':video_player_android:generateReleaseLintModel', task ':video_player_android:prepareLintJarForPublish', task ':wakelock_plus:createFullJarRelease', task ':wakelock_plus:extractProguardFiles', task ':wakelock_plus:generateReleaseLintModel', task ':wakelock_plus:prepareLintJarForPublish', task ':app:generateReleaseLintVitalReportModel', task ':android_file_picker:stripReleaseDebugSymbols', task ':android_file_picker:copyReleaseJniLibsProjectAndLocalJars', task ':android_file_picker:extractDeepLinksForAarRelease', task ':android_file_picker:extractReleaseAnnotations', task ':android_file_picker:mergeReleaseConsumerProguardFiles', task ':android_file_picker:mergeReleaseJavaResource', task ':android_file_picker:syncReleaseLibJars', task ':android_file_picker:bundleReleaseLocalLintAar', task ':just_audio:stripReleaseDebugSymbols', task ':just_audio:copyReleaseJniLibsProjectAndLocalJars', task ':just_audio:extractDeepLinksForAarRelease', task ':just_audio:extractReleaseAnnotations', task ':just_audio:mergeReleaseConsumerProguardFiles', task ':just_audio:mergeReleaseJavaResource', task ':just_audio:syncReleaseLibJars', task ':just_audio:bundleReleaseLocalLintAar', task ':audio_session:stripReleaseDebugSymbols', task ':audio_session:copyReleaseJniLibsProjectAndLocalJars', task ':audio_session:extractDeepLinksForAarRelease', task ':audio_session:extractReleaseAnnotations', task ':audio_session:mergeReleaseConsumerProguardFiles', task ':audio_session:mergeReleaseJavaResource', task ':audio_session:syncReleaseLibJars', task ':audio_session:bundleReleaseLocalLintAar', task ':livekit_client:stripReleaseDebugSymbols', task ':livekit_client:copyReleaseJniLibsProjectAndLocalJars', task ':livekit_client:extractDeepLinksForAarRelease', task ':livekit_client:extractReleaseAnnotations', task ':livekit_client:mergeReleaseConsumerProguardFiles', task ':livekit_client:mergeReleaseJavaResource', task ':livekit_client:syncReleaseLibJars', task ':livekit_client:bundleReleaseLocalLintAar', task ':connectivity_plus:stripReleaseDebugSymbols', task ':connectivity_plus:copyReleaseJniLibsProjectAndLocalJars', task ':connectivity_plus:extractDeepLinksForAarRelease', task ':connectivity_plus:extractReleaseAnnotations', task ':connectivity_plus:mergeReleaseConsumerProguardFiles', task ':connectivity_plus:mergeReleaseJavaResource', task ':connectivity_plus:syncReleaseLibJars', task ':connectivity_plus:bundleReleaseLocalLintAar', task ':desktop_drop:stripReleaseDebugSymbols', task ':desktop_drop:copyReleaseJniLibsProjectAndLocalJars', task ':desktop_drop:extractDeepLinksForAarRelease', task ':desktop_drop:extractReleaseAnnotations', task ':desktop_drop:mergeReleaseConsumerProguardFiles', task ':desktop_drop:mergeReleaseJavaResource', task ':desktop_drop:syncReleaseLibJars', task ':desktop_drop:bundleReleaseLocalLintAar', task ':device_info_plus:stripReleaseDebugSymbols', task ':device_info_plus:copyReleaseJniLibsProjectAndLocalJars', task ':device_info_plus:extractDeepLinksForAarRelease', task ':device_info_plus:extractReleaseAnnotations', task ':device_info_plus:mergeReleaseConsumerProguardFiles', task ':device_info_plus:mergeReleaseJavaResource', task ':device_info_plus:syncReleaseLibJars', task ':device_info_plus:bundleReleaseLocalLintAar', task ':dynamic_color:stripReleaseDebugSymbols', task ':dynamic_color:copyReleaseJniLibsProjectAndLocalJars', task ':dynamic_color:extractDeepLinksForAarRelease', task ':dynamic_color:extractReleaseAnnotations', task ':dynamic_color:mergeReleaseConsumerProguardFiles', task ':dynamic_color:mergeReleaseJavaResource', task ':dynamic_color:syncReleaseLibJars', task ':dynamic_color:bundleReleaseLocalLintAar', task ':emoji_picker_flutter:stripReleaseDebugSymbols', task ':emoji_picker_flutter:copyReleaseJniLibsProjectAndLocalJars', task ':emoji_picker_flutter:extractDeepLinksForAarRelease', task ':emoji_picker_flutter:extractReleaseAnnotations', task ':emoji_picker_flutter:mergeReleaseConsumerProguardFiles', task ':emoji_picker_flutter:mergeReleaseJavaResource', task ':emoji_picker_flutter:syncReleaseLibJars', task ':emoji_picker_flutter:bundleReleaseLocalLintAar', task ':file_selector_android:stripReleaseDebugSymbols', task ':file_selector_android:copyReleaseJniLibsProjectAndLocalJars', task ':file_selector_android:extractDeepLinksForAarRelease', task ':file_selector_android:extractReleaseAnnotations', task ':file_selector_android:mergeReleaseConsumerProguardFiles', task ':file_selector_android:mergeReleaseJavaResource', task ':file_selector_android:syncReleaseLibJars', task ':file_selector_android:bundleReleaseLocalLintAar', task ':flutter_callkit_incoming:stripReleaseDebugSymbols', task ':flutter_callkit_incoming:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_callkit_incoming:extractDeepLinksForAarRelease', task ':flutter_callkit_incoming:extractReleaseAnnotations', task ':flutter_callkit_incoming:mergeReleaseConsumerProguardFiles', task ':flutter_callkit_incoming:mergeReleaseJavaResource', task ':flutter_callkit_incoming:syncReleaseLibJars', task ':flutter_callkit_incoming:bundleReleaseLocalLintAar', task ':flutter_foreground_task:stripReleaseDebugSymbols', task ':flutter_foreground_task:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_foreground_task:extractDeepLinksForAarRelease', task ':flutter_foreground_task:extractReleaseAnnotations', task ':flutter_foreground_task:mergeReleaseConsumerProguardFiles', task ':flutter_foreground_task:mergeReleaseJavaResource', task ':flutter_foreground_task:syncReleaseLibJars', task ':flutter_foreground_task:bundleReleaseLocalLintAar', task ':flutter_local_notifications:stripReleaseDebugSymbols', task ':flutter_local_notifications:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_local_notifications:extractDeepLinksForAarRelease', task ':flutter_local_notifications:extractReleaseAnnotations', task ':flutter_local_notifications:mergeReleaseConsumerProguardFiles', task ':flutter_local_notifications:mergeReleaseJavaResource', task ':flutter_local_notifications:syncReleaseLibJars', task ':flutter_local_notifications:bundleReleaseLocalLintAar', task ':flutter_new_badger:stripReleaseDebugSymbols', task ':flutter_new_badger:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_new_badger:extractDeepLinksForAarRelease', task ':flutter_new_badger:extractReleaseAnnotations', task ':flutter_new_badger:mergeReleaseConsumerProguardFiles', task ':flutter_new_badger:mergeReleaseJavaResource', task ':flutter_new_badger:syncReleaseLibJars', task ':flutter_new_badger:bundleReleaseLocalLintAar', task ':image_picker_android:stripReleaseDebugSymbols', task ':image_picker_android:copyReleaseJniLibsProjectAndLocalJars', task ':image_picker_android:extractDeepLinksForAarRelease', task ':image_picker_android:extractReleaseAnnotations', task ':image_picker_android:mergeReleaseConsumerProguardFiles', task ':image_picker_android:mergeReleaseJavaResource', task ':image_picker_android:syncReleaseLibJars', task ':image_picker_android:bundleReleaseLocalLintAar', task ':local_auth_android:stripReleaseDebugSymbols', task ':local_auth_android:copyReleaseJniLibsProjectAndLocalJars', task ':local_auth_android:extractDeepLinksForAarRelease', task ':local_auth_android:extractReleaseAnnotations', task ':local_auth_android:mergeReleaseConsumerProguardFiles', task ':local_auth_android:mergeReleaseJavaResource', task ':local_auth_android:syncReleaseLibJars', task ':local_auth_android:bundleReleaseLocalLintAar', task ':flutter_plugin_android_lifecycle:stripReleaseDebugSymbols', task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_plugin_android_lifecycle:extractDeepLinksForAarRelease', task ':flutter_plugin_android_lifecycle:extractReleaseAnnotations', task ':flutter_plugin_android_lifecycle:mergeReleaseConsumerProguardFiles', task ':flutter_plugin_android_lifecycle:mergeReleaseJavaResource', task ':flutter_plugin_android_lifecycle:syncReleaseLibJars', task ':flutter_plugin_android_lifecycle:bundleReleaseLocalLintAar', task ':flutter_secure_storage:stripReleaseDebugSymbols', task ':flutter_secure_storage:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_secure_storage:extractDeepLinksForAarRelease', task ':flutter_secure_storage:extractReleaseAnnotations', task ':flutter_secure_storage:mergeReleaseConsumerProguardFiles', task ':flutter_secure_storage:mergeReleaseJavaResource', task ':flutter_secure_storage:syncReleaseLibJars', task ':flutter_secure_storage:bundleReleaseLocalLintAar', task ':flutter_shortcuts_new:stripReleaseDebugSymbols', task ':flutter_shortcuts_new:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_shortcuts_new:extractDeepLinksForAarRelease', task ':flutter_shortcuts_new:extractReleaseAnnotations', task ':flutter_shortcuts_new:mergeReleaseConsumerProguardFiles', task ':flutter_shortcuts_new:mergeReleaseJavaResource', task ':flutter_shortcuts_new:syncReleaseLibJars', task ':flutter_shortcuts_new:bundleReleaseLocalLintAar', task ':flutter_vodozemac:stripReleaseDebugSymbols', task ':flutter_vodozemac:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_vodozemac:extractDeepLinksForAarRelease', task ':flutter_vodozemac:extractReleaseAnnotations', task ':flutter_vodozemac:mergeReleaseConsumerProguardFiles', task ':flutter_vodozemac:mergeReleaseJavaResource', task ':flutter_vodozemac:syncReleaseLibJars', task ':flutter_vodozemac:bundleReleaseLocalLintAar', task ':flutter_web_auth_2:stripReleaseDebugSymbols', task ':flutter_web_auth_2:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_web_auth_2:extractDeepLinksForAarRelease', task ':flutter_web_auth_2:extractReleaseAnnotations', task ':flutter_web_auth_2:mergeReleaseConsumerProguardFiles', task ':flutter_web_auth_2:mergeReleaseJavaResource', task ':flutter_web_auth_2:syncReleaseLibJars', task ':flutter_web_auth_2:bundleReleaseLocalLintAar', task ':flutter_webrtc:stripReleaseDebugSymbols', task ':flutter_webrtc:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_webrtc:extractDeepLinksForAarRelease', task ':flutter_webrtc:extractReleaseAnnotations', task ':flutter_webrtc:mergeReleaseConsumerProguardFiles', task ':flutter_webrtc:mergeReleaseJavaResource', task ':flutter_webrtc:syncReleaseLibJars', task ':flutter_webrtc:bundleReleaseLocalLintAar', task ':geolocator_android:stripReleaseDebugSymbols', task ':geolocator_android:copyReleaseJniLibsProjectAndLocalJars', task ':geolocator_android:extractDeepLinksForAarRelease', task ':geolocator_android:extractReleaseAnnotations', task ':geolocator_android:mergeReleaseConsumerProguardFiles', task ':geolocator_android:mergeReleaseJavaResource', task ':geolocator_android:syncReleaseLibJars', task ':geolocator_android:bundleReleaseLocalLintAar', task ':jni_flutter:stripReleaseDebugSymbols', task ':jni_flutter:copyReleaseJniLibsProjectAndLocalJars', task ':jni_flutter:extractDeepLinksForAarRelease', task ':jni_flutter:extractReleaseAnnotations', task ':jni_flutter:mergeReleaseConsumerProguardFiles', task ':jni_flutter:mergeReleaseJavaResource', task ':jni_flutter:syncReleaseLibJars', task ':jni_flutter:bundleReleaseLocalLintAar', task ':jni:stripReleaseDebugSymbols', task ':jni:copyReleaseJniLibsProjectAndLocalJars', task ':jni:extractDeepLinksForAarRelease', task ':jni:extractReleaseAnnotations', task ':jni:mergeReleaseConsumerProguardFiles', task ':jni:mergeReleaseJavaResource', task ':jni:syncReleaseLibJars', task ':jni:bundleReleaseLocalLintAar', task ':light_compressor_v2:stripReleaseDebugSymbols', task ':light_compressor_v2:copyReleaseJniLibsProjectAndLocalJars', task ':light_compressor_v2:extractDeepLinksForAarRelease', task ':light_compressor_v2:extractReleaseAnnotations', task ':light_compressor_v2:mergeReleaseConsumerProguardFiles', task ':light_compressor_v2:mergeReleaseJavaResource', task ':light_compressor_v2:syncReleaseLibJars', task ':light_compressor_v2:bundleReleaseLocalLintAar', task ':managed_configurations:stripReleaseDebugSymbols', task ':managed_configurations:copyReleaseJniLibsProjectAndLocalJars', task ':managed_configurations:extractDeepLinksForAarRelease', task ':managed_configurations:extractReleaseAnnotations', task ':managed_configurations:mergeReleaseConsumerProguardFiles', task ':managed_configurations:mergeReleaseJavaResource', task ':managed_configurations:syncReleaseLibJars', task ':managed_configurations:bundleReleaseLocalLintAar', task ':native_imaging:stripReleaseDebugSymbols', task ':native_imaging:copyReleaseJniLibsProjectAndLocalJars', task ':native_imaging:extractDeepLinksForAarRelease', task ':native_imaging:extractReleaseAnnotations', task ':native_imaging:mergeReleaseConsumerProguardFiles', task ':native_imaging:mergeReleaseJavaResource', task ':native_imaging:syncReleaseLibJars', task ':native_imaging:bundleReleaseLocalLintAar', task ':wakelock_plus:stripReleaseDebugSymbols', task ':wakelock_plus:copyReleaseJniLibsProjectAndLocalJars', task ':wakelock_plus:extractDeepLinksForAarRelease', task ':wakelock_plus:extractReleaseAnnotations', task ':wakelock_plus:mergeReleaseConsumerProguardFiles', task ':wakelock_plus:mergeReleaseJavaResource', task ':wakelock_plus:syncReleaseLibJars', task ':wakelock_plus:bundleReleaseLocalLintAar', task ':package_info_plus:stripReleaseDebugSymbols', task ':package_info_plus:copyReleaseJniLibsProjectAndLocalJars', task ':package_info_plus:extractDeepLinksForAarRelease', task ':package_info_plus:extractReleaseAnnotations', task ':package_info_plus:mergeReleaseConsumerProguardFiles', task ':package_info_plus:mergeReleaseJavaResource', task ':package_info_plus:syncReleaseLibJars', task ':package_info_plus:bundleReleaseLocalLintAar', task ':pasteboard:stripReleaseDebugSymbols', task ':pasteboard:copyReleaseJniLibsProjectAndLocalJars', task ':pasteboard:extractDeepLinksForAarRelease', task ':pasteboard:extractReleaseAnnotations', task ':pasteboard:mergeReleaseConsumerProguardFiles', task ':pasteboard:mergeReleaseJavaResource', task ':pasteboard:syncReleaseLibJars', task ':pasteboard:bundleReleaseLocalLintAar', task ':qr_code_scanner_plus:stripReleaseDebugSymbols', task ':qr_code_scanner_plus:copyReleaseJniLibsProjectAndLocalJars', task ':qr_code_scanner_plus:extractDeepLinksForAarRelease', task ':qr_code_scanner_plus:extractReleaseAnnotations', task ':qr_code_scanner_plus:mergeReleaseConsumerProguardFiles', task ':qr_code_scanner_plus:mergeReleaseJavaResource', task ':qr_code_scanner_plus:syncReleaseLibJars', task ':qr_code_scanner_plus:bundleReleaseLocalLintAar', task ':receive_sharing_intent:stripReleaseDebugSymbols', task ':receive_sharing_intent:copyReleaseJniLibsProjectAndLocalJars', task ':receive_sharing_intent:extractDeepLinksForAarRelease', task ':receive_sharing_intent:extractReleaseAnnotations', task ':receive_sharing_intent:mergeReleaseConsumerProguardFiles', task ':receive_sharing_intent:mergeReleaseJavaResource', task ':receive_sharing_intent:syncReleaseLibJars', task ':receive_sharing_intent:bundleReleaseLocalLintAar', task ':record_android:stripReleaseDebugSymbols', task ':record_android:copyReleaseJniLibsProjectAndLocalJars', task ':record_android:extractDeepLinksForAarRelease', task ':record_android:extractReleaseAnnotations', task ':record_android:mergeReleaseConsumerProguardFiles', task ':record_android:mergeReleaseJavaResource', task ':record_android:syncReleaseLibJars', task ':record_android:bundleReleaseLocalLintAar', task ':share_plus:stripReleaseDebugSymbols', task ':share_plus:copyReleaseJniLibsProjectAndLocalJars', task ':share_plus:extractDeepLinksForAarRelease', task ':share_plus:extractReleaseAnnotations', task ':share_plus:mergeReleaseConsumerProguardFiles', task ':share_plus:mergeReleaseJavaResource', task ':share_plus:syncReleaseLibJars', task ':share_plus:bundleReleaseLocalLintAar', task ':shared_preferences_android:stripReleaseDebugSymbols', task ':shared_preferences_android:copyReleaseJniLibsProjectAndLocalJars', task ':shared_preferences_android:extractDeepLinksForAarRelease', task ':shared_preferences_android:extractReleaseAnnotations', task ':shared_preferences_android:mergeReleaseConsumerProguardFiles', task ':shared_preferences_android:mergeReleaseJavaResource', task ':shared_preferences_android:syncReleaseLibJars', task ':shared_preferences_android:bundleReleaseLocalLintAar', task ':unifiedpush_android:stripReleaseDebugSymbols', task ':unifiedpush_android:copyReleaseJniLibsProjectAndLocalJars', task ':unifiedpush_android:extractDeepLinksForAarRelease', task ':unifiedpush_android:extractReleaseAnnotations', task ':unifiedpush_android:mergeReleaseConsumerProguardFiles', task ':unifiedpush_android:mergeReleaseJavaResource', task ':unifiedpush_android:syncReleaseLibJars', task ':unifiedpush_android:bundleReleaseLocalLintAar', task ':url_launcher_android:stripReleaseDebugSymbols', task ':url_launcher_android:copyReleaseJniLibsProjectAndLocalJars', task ':url_launcher_android:extractDeepLinksForAarRelease', task ':url_launcher_android:extractReleaseAnnotations', task ':url_launcher_android:mergeReleaseConsumerProguardFiles', task ':url_launcher_android:mergeReleaseJavaResource', task ':url_launcher_android:syncReleaseLibJars', task ':url_launcher_android:bundleReleaseLocalLintAar', task ':video_player_android:stripReleaseDebugSymbols', task ':video_player_android:copyReleaseJniLibsProjectAndLocalJars', task ':video_player_android:extractDeepLinksForAarRelease', task ':video_player_android:extractReleaseAnnotations', task ':video_player_android:mergeReleaseConsumerProguardFiles', task ':video_player_android:mergeReleaseJavaResource', task ':video_player_android:syncReleaseLibJars', task ':video_player_android:bundleReleaseLocalLintAar', task ':android_file_picker:writeReleaseLintModelMetadata', task ':audio_session:lintVitalAnalyzeRelease', task ':audio_session:writeReleaseLintModelMetadata', task ':connectivity_plus:lintVitalAnalyzeRelease', task ':connectivity_plus:writeReleaseLintModelMetadata', task ':desktop_drop:lintVitalAnalyzeRelease', task ':desktop_drop:writeReleaseLintModelMetadata', task ':device_info_plus:lintVitalAnalyzeRelease', task ':device_info_plus:writeReleaseLintModelMetadata', task ':dynamic_color:lintVitalAnalyzeRelease', task ':dynamic_color:writeReleaseLintModelMetadata', task ':emoji_picker_flutter:lintVitalAnalyzeRelease', task ':emoji_picker_flutter:writeReleaseLintModelMetadata', task ':file_selector_android:lintVitalAnalyzeRelease', task ':file_selector_android:writeReleaseLintModelMetadata', task ':flutter_callkit_incoming:lintVitalAnalyzeRelease', task ':flutter_callkit_incoming:writeReleaseLintModelMetadata', task ':flutter_foreground_task:lintVitalAnalyzeRelease', task ':flutter_foreground_task:writeReleaseLintModelMetadata', task ':flutter_local_notifications:lintVitalAnalyzeRelease', task ':flutter_local_notifications:writeReleaseLintModelMetadata', task ':flutter_new_badger:lintVitalAnalyzeRelease', task ':flutter_new_badger:writeReleaseLintModelMetadata', task ':flutter_plugin_android_lifecycle:lintVitalAnalyzeRelease', task ':flutter_plugin_android_lifecycle:writeReleaseLintModelMetadata', task ':flutter_secure_storage:lintVitalAnalyzeRelease', task ':flutter_secure_storage:writeReleaseLintModelMetadata', task ':flutter_shortcuts_new:lintVitalAnalyzeRelease', task ':flutter_shortcuts_new:writeReleaseLintModelMetadata', task ':flutter_vodozemac:lintVitalAnalyzeRelease', task ':flutter_vodozemac:writeReleaseLintModelMetadata', task ':flutter_web_auth_2:lintVitalAnalyzeRelease', task ':flutter_web_auth_2:writeReleaseLintModelMetadata', task ':flutter_webrtc:lintVitalAnalyzeRelease', task ':flutter_webrtc:writeReleaseLintModelMetadata', task ':geolocator_android:lintVitalAnalyzeRelease', task ':geolocator_android:writeReleaseLintModelMetadata', task ':image_picker_android:lintVitalAnalyzeRelease', task ':image_picker_android:writeReleaseLintModelMetadata', task ':jni:lintVitalAnalyzeRelease', task ':jni:writeReleaseLintModelMetadata', task ':jni_flutter:lintVitalAnalyzeRelease', task ':jni_flutter:writeReleaseLintModelMetadata', task ':just_audio:lintVitalAnalyzeRelease', task ':just_audio:writeReleaseLintModelMetadata', task ':light_compressor_v2:lintVitalAnalyzeRelease', task ':light_compressor_v2:writeReleaseLintModelMetadata', task ':livekit_client:lintVitalAnalyzeRelease', task ':livekit_client:writeReleaseLintModelMetadata', task ':local_auth_android:lintVitalAnalyzeRelease', task ':local_auth_android:writeReleaseLintModelMetadata', task ':managed_configurations:lintVitalAnalyzeRelease', task ':managed_configurations:writeReleaseLintModelMetadata', task ':native_imaging:lintVitalAnalyzeRelease', task ':native_imaging:writeReleaseLintModelMetadata', task ':package_info_plus:lintVitalAnalyzeRelease', task ':package_info_plus:writeReleaseLintModelMetadata', task ':pasteboard:lintVitalAnalyzeRelease', task ':pasteboard:writeReleaseLintModelMetadata', task ':qr_code_scanner_plus:lintVitalAnalyzeRelease', task ':qr_code_scanner_plus:writeReleaseLintModelMetadata', task ':receive_sharing_intent:lintVitalAnalyzeRelease', task ':receive_sharing_intent:writeReleaseLintModelMetadata', task ':record_android:lintVitalAnalyzeRelease', task ':record_android:writeReleaseLintModelMetadata', task ':share_plus:lintVitalAnalyzeRelease', task ':share_plus:writeReleaseLintModelMetadata', task ':shared_preferences_android:lintVitalAnalyzeRelease', task ':shared_preferences_android:writeReleaseLintModelMetadata', task ':unifiedpush_android:lintVitalAnalyzeRelease', task ':unifiedpush_android:writeReleaseLintModelMetadata', task ':url_launcher_android:lintVitalAnalyzeRelease', task ':url_launcher_android:writeReleaseLintModelMetadata', task ':video_player_android:lintVitalAnalyzeRelease', task ':video_player_android:writeReleaseLintModelMetadata', task ':wakelock_plus:lintVitalAnalyzeRelease', task ':wakelock_plus:writeReleaseLintModelMetadata', task ':app:lintVitalAnalyzeRelease', task ':audio_session:generateReleaseLintVitalModel', task ':connectivity_plus:generateReleaseLintVitalModel', task ':desktop_drop:generateReleaseLintVitalModel', task ':device_info_plus:generateReleaseLintVitalModel', task ':dynamic_color:generateReleaseLintVitalModel', task ':emoji_picker_flutter:generateReleaseLintVitalModel', task ':file_selector_android:generateReleaseLintVitalModel', task ':flutter_callkit_incoming:generateReleaseLintVitalModel', task ':flutter_foreground_task:generateReleaseLintVitalModel', task ':flutter_local_notifications:generateReleaseLintVitalModel', task ':flutter_new_badger:generateReleaseLintVitalModel', task ':flutter_plugin_android_lifecycle:generateReleaseLintVitalModel', task ':flutter_secure_storage:generateReleaseLintVitalModel', task ':flutter_shortcuts_new:generateReleaseLintVitalModel', task ':flutter_vodozemac:generateReleaseLintVitalModel', task ':flutter_web_auth_2:generateReleaseLintVitalModel', task ':flutter_webrtc:generateReleaseLintVitalModel', task ':geolocator_android:generateReleaseLintVitalModel', task ':image_picker_android:generateReleaseLintVitalModel', task ':jni:generateReleaseLintVitalModel', task ':jni_flutter:generateReleaseLintVitalModel', task ':just_audio:generateReleaseLintVitalModel', task ':light_compressor_v2:generateReleaseLintVitalModel', task ':livekit_client:generateReleaseLintVitalModel', task ':local_auth_android:generateReleaseLintVitalModel', task ':managed_configurations:generateReleaseLintVitalModel', task ':native_imaging:generateReleaseLintVitalModel', task ':package_info_plus:generateReleaseLintVitalModel', task ':pasteboard:generateReleaseLintVitalModel', task ':qr_code_scanner_plus:generateReleaseLintVitalModel', task ':receive_sharing_intent:generateReleaseLintVitalModel', task ':record_android:generateReleaseLintVitalModel', task ':share_plus:generateReleaseLintVitalModel', task ':shared_preferences_android:generateReleaseLintVitalModel', task ':unifiedpush_android:generateReleaseLintVitalModel', task ':url_launcher_android:generateReleaseLintVitalModel', task ':video_player_android:generateReleaseLintVitalModel', task ':wakelock_plus:generateReleaseLintVitalModel', task ':app:lintVitalReportRelease', task ':app:lintVitalRelease', task ':app:convertShrunkResourcesToBinaryRelease', task ':app:optimizeReleaseResources', task ':app:collectReleaseDependencies', task ':app:sdkReleaseDependencyData', task ':app:validateSigningRelease', task ':app:writeReleaseAppMetadata', task ':app:writeReleaseSigningConfigVersions', task ':app:packageRelease', task ':app:createReleaseApkListingFileRedirect', task ':app:assembleRelease']
+Tasks that were excluded: []
+work action Parameters of FilterShrinkerRulesTransform (Thread[#242,included builds,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[#242,included builds,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[#242,included builds,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[#242,included builds,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[#242,included builds,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[#242,included builds,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[#242,included builds,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[#242,included builds,5,main]) started.
+Resolve mutations for :app:ReleaseMinSdkCheck (Thread[#242,included builds,5,main]) started.
+:app:ReleaseMinSdkCheck (Thread[#242,included builds,5,main]) started.
+
+> Task :app:ReleaseMinSdkCheck
+Caching disabled for task ':app:ReleaseMinSdkCheck' because:
+  Build cache is disabled
+Task ':app:ReleaseMinSdkCheck' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :android_file_picker:preBuild (Thread[#242,included builds,5,main]) started.
+:android_file_picker:preBuild (Thread[#242,included builds,5,main]) started.
+
+> Task :android_file_picker:preBuild UP-TO-DATE
+Skipping task ':android_file_picker:preBuild' as it has no actions.
+Resolve mutations for :android_file_picker:preReleaseBuild (Thread[#242,included builds,5,main]) started.
+:android_file_picker:preReleaseBuild (Thread[#242,included builds,5,main]) started.
+
+> Task :android_file_picker:preReleaseBuild UP-TO-DATE
+Skipping task ':android_file_picker:preReleaseBuild' as it has no actions.
+Resolve mutations for :android_file_picker:mergeReleaseJniLibFolders (Thread[#242,included builds,5,main]) started.
+:android_file_picker:mergeReleaseJniLibFolders (Thread[#242,included builds,5,main]) started.
+
+> Task :android_file_picker:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':android_file_picker:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':android_file_picker:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :android_file_picker:mergeReleaseNativeLibs (Thread[#242,included builds,5,main]) started.
+:android_file_picker:mergeReleaseNativeLibs (Thread[#242,included builds,5,main]) started.
+
+> Task :android_file_picker:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':android_file_picker:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :android_file_picker:copyReleaseJniLibsProjectOnly (Thread[#242,included builds,5,main]) started.
+:android_file_picker:copyReleaseJniLibsProjectOnly (Thread[#242,included builds,5,main]) started.
+
+> Task :android_file_picker:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':android_file_picker:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':android_file_picker:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :android_file_picker) (Thread[#248,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :app:validateCompileSdkVersion (Thread[#248,Execution worker Thread 6,5,main]) started.
+:app:validateCompileSdkVersion (Thread[#248,Execution worker Thread 6,5,main]) started.
+
+> Task :app:validateCompileSdkVersion
+Caching disabled for task ':app:validateCompileSdkVersion' because:
+  Build cache is disabled
+Task ':app:validateCompileSdkVersion' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :app:preBuild (Thread[#248,Execution worker Thread 6,5,main]) started.
+:app:preBuild (Thread[#248,Execution worker Thread 6,5,main]) started.
+
+> Task :app:preBuild
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preReleaseBuild (Thread[#245,Execution worker Thread 3,5,main]) started.
+:app:preReleaseBuild (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :app:preReleaseBuild
+Skipping task ':app:preReleaseBuild' as it has no actions.
+Resolve mutations for :app:configureCMakeRelease[arm64-v8a] (Thread[#245,Execution worker Thread 3,5,main]) started.
+:app:configureCMakeRelease[arm64-v8a] (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :app:configureCMakeRelease[arm64-v8a]
+Caching disabled for task ':app:configureCMakeRelease[arm64-v8a]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:configureCMakeRelease[arm64-v8a]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : Start JSON generation. Platform version: 24 min SDK version: arm64-v8a
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : rebuilding JSON C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\arm64-v8a\android_gradle_build.json due to:
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : - no fingerprint file, will remove stale configuration folder
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : removing stale contents from 'C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\arm64-v8a'
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : created folder 'C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\arm64-v8a'
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : executing cmake @echo off
+"C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=24" ^
+  "-DANDROID_PLATFORM=android-24" ^
+  "-DANDROID_ABI=arm64-v8a" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=arm64-v8a" ^
+  "-DANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\arm64-v8a" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\arm64-v8a" ^
+  "-BC:\\Users\\Administrator\\fluffychat\\build\\.cxx\\release\\5r1ui4s4\\arm64-v8a" ^
+  -GNinja ^
+  -Wno-dev ^
+  --no-warn-unused-cli ^
+  "-DCMAKE_BUILD_TYPE=release"
+
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : @echo off
+"C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=24" ^
+  "-DANDROID_PLATFORM=android-24" ^
+  "-DANDROID_ABI=arm64-v8a" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=arm64-v8a" ^
+  "-DANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\arm64-v8a" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\arm64-v8a" ^
+  "-BC:\\Users\\Administrator\\fluffychat\\build\\.cxx\\release\\5r1ui4s4\\arm64-v8a" ^
+  -GNinja ^
+  -Wno-dev ^
+  --no-warn-unused-cli ^
+  "-DCMAKE_BUILD_TYPE=release"
+
+Starting process 'command 'C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''. Working directory: C:\Users\Administrator\fluffychat\android\app Command: C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe -HC:\flutter\packages\flutter_tools\gradle\src\main\scripts -DCMAKE_SYSTEM_NAME=Android -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_SYSTEM_VERSION=24 -DANDROID_PLATFORM=android-24 -DANDROID_ABI=arm64-v8a -DCMAKE_ANDROID_ARCH_ABI=arm64-v8a -DANDROID_NDK=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_ANDROID_NDK=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_TOOLCHAIN_FILE=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358\build\cmake\android.toolchain.cmake -DCMAKE_MAKE_PROGRAM=C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe -DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\obj\arm64-v8a -DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\obj\arm64-v8a -BC:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\arm64-v8a -GNinja -Wno-dev --no-warn-unused-cli -DCMAKE_BUILD_TYPE=release
+Successfully started process 'command 'C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : Received process result: 0
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\arm64-v8a\compile_commands.json.bin existed but not C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\arm64-v8a\compile_commands.json
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : done executing cmake
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : JSON generation completed without problems
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : Writing build model to C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\logs\arm64-v8a\build_model.json
+Resolve mutations for :app:buildCMakeRelease[arm64-v8a] (Thread[#245,Execution worker Thread 3,5,main]) started.
+:app:buildCMakeRelease[arm64-v8a] (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :app:buildCMakeRelease[arm64-v8a]
+Caching disabled for task ':app:buildCMakeRelease[arm64-v8a]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:buildCMakeRelease[arm64-v8a]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: starting build
+C/C++: reading expected JSONs
+C/C++: done reading expected JSONs
+C/C++: executing build commands for targets that produce .so files or executables
+C/C++: evaluate miniconfig
+C/C++: no libraries
+Resolve mutations for :app:configureCMakeRelease[armeabi-v7a] (Thread[#245,Execution worker Thread 3,5,main]) started.
+:app:configureCMakeRelease[armeabi-v7a] (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :app:configureCMakeRelease[armeabi-v7a]
+Caching disabled for task ':app:configureCMakeRelease[armeabi-v7a]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:configureCMakeRelease[armeabi-v7a]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : Start JSON generation. Platform version: 24 min SDK version: armeabi-v7a
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : rebuilding JSON C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\armeabi-v7a\android_gradle_build.json due to:
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : - no fingerprint file, will remove stale configuration folder
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : removing stale contents from 'C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\armeabi-v7a'
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : created folder 'C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\armeabi-v7a'
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : executing cmake @echo off
+"C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=24" ^
+  "-DANDROID_PLATFORM=android-24" ^
+  "-DANDROID_ABI=armeabi-v7a" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=armeabi-v7a" ^
+  "-DANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\armeabi-v7a" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\armeabi-v7a" ^
+  "-BC:\\Users\\Administrator\\fluffychat\\build\\.cxx\\release\\5r1ui4s4\\armeabi-v7a" ^
+  -GNinja ^
+  -Wno-dev ^
+  --no-warn-unused-cli ^
+  "-DCMAKE_BUILD_TYPE=release"
+
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : @echo off
+"C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=24" ^
+  "-DANDROID_PLATFORM=android-24" ^
+  "-DANDROID_ABI=armeabi-v7a" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=armeabi-v7a" ^
+  "-DANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\armeabi-v7a" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\armeabi-v7a" ^
+  "-BC:\\Users\\Administrator\\fluffychat\\build\\.cxx\\release\\5r1ui4s4\\armeabi-v7a" ^
+  -GNinja ^
+  -Wno-dev ^
+  --no-warn-unused-cli ^
+  "-DCMAKE_BUILD_TYPE=release"
+
+Starting process 'command 'C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''. Working directory: C:\Users\Administrator\fluffychat\android\app Command: C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe -HC:\flutter\packages\flutter_tools\gradle\src\main\scripts -DCMAKE_SYSTEM_NAME=Android -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_SYSTEM_VERSION=24 -DANDROID_PLATFORM=android-24 -DANDROID_ABI=armeabi-v7a -DCMAKE_ANDROID_ARCH_ABI=armeabi-v7a -DANDROID_NDK=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_ANDROID_NDK=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_TOOLCHAIN_FILE=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358\build\cmake\android.toolchain.cmake -DCMAKE_MAKE_PROGRAM=C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe -DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\obj\armeabi-v7a -DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\obj\armeabi-v7a -BC:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\armeabi-v7a -GNinja -Wno-dev --no-warn-unused-cli -DCMAKE_BUILD_TYPE=release
+Successfully started process 'command 'C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : Received process result: 0
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\armeabi-v7a\compile_commands.json.bin existed but not C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\armeabi-v7a\compile_commands.json
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : done executing cmake
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : JSON generation completed without problems
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : Writing build model to C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\logs\armeabi-v7a\build_model.json
+Resolve mutations for :app:buildCMakeRelease[armeabi-v7a] (Thread[#245,Execution worker Thread 3,5,main]) started.
+:app:buildCMakeRelease[armeabi-v7a] (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :app:buildCMakeRelease[armeabi-v7a]
+Caching disabled for task ':app:buildCMakeRelease[armeabi-v7a]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:buildCMakeRelease[armeabi-v7a]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: starting build
+C/C++: reading expected JSONs
+C/C++: done reading expected JSONs
+C/C++: executing build commands for targets that produce .so files or executables
+C/C++: evaluate miniconfig
+C/C++: no libraries
+Resolve mutations for :app:configureCMakeRelease[x86] (Thread[#245,Execution worker Thread 3,5,main]) started.
+:app:configureCMakeRelease[x86] (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :app:configureCMakeRelease[x86]
+Caching disabled for task ':app:configureCMakeRelease[x86]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:configureCMakeRelease[x86]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : Start JSON generation. Platform version: 24 min SDK version: x86
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : rebuilding JSON C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86\android_gradle_build.json due to:
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : - no fingerprint file, will remove stale configuration folder
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : removing stale contents from 'C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86'
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : created folder 'C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86'
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : executing cmake @echo off
+"C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=24" ^
+  "-DANDROID_PLATFORM=android-24" ^
+  "-DANDROID_ABI=x86" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=x86" ^
+  "-DANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\x86" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\x86" ^
+  "-BC:\\Users\\Administrator\\fluffychat\\build\\.cxx\\release\\5r1ui4s4\\x86" ^
+  -GNinja ^
+  -Wno-dev ^
+  --no-warn-unused-cli ^
+  "-DCMAKE_BUILD_TYPE=release"
+
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : @echo off
+"C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=24" ^
+  "-DANDROID_PLATFORM=android-24" ^
+  "-DANDROID_ABI=x86" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=x86" ^
+  "-DANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\x86" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\x86" ^
+  "-BC:\\Users\\Administrator\\fluffychat\\build\\.cxx\\release\\5r1ui4s4\\x86" ^
+  -GNinja ^
+  -Wno-dev ^
+  --no-warn-unused-cli ^
+  "-DCMAKE_BUILD_TYPE=release"
+
+Starting process 'command 'C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''. Working directory: C:\Users\Administrator\fluffychat\android\app Command: C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe -HC:\flutter\packages\flutter_tools\gradle\src\main\scripts -DCMAKE_SYSTEM_NAME=Android -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_SYSTEM_VERSION=24 -DANDROID_PLATFORM=android-24 -DANDROID_ABI=x86 -DCMAKE_ANDROID_ARCH_ABI=x86 -DANDROID_NDK=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_ANDROID_NDK=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_TOOLCHAIN_FILE=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358\build\cmake\android.toolchain.cmake -DCMAKE_MAKE_PROGRAM=C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe -DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\obj\x86 -DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\obj\x86 -BC:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86 -GNinja -Wno-dev --no-warn-unused-cli -DCMAKE_BUILD_TYPE=release
+Successfully started process 'command 'C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : Received process result: 0
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86\compile_commands.json.bin existed but not C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86\compile_commands.json
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : done executing cmake
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : JSON generation completed without problems
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86 : Writing build model to C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\logs\x86\build_model.json
+Resolve mutations for :app:buildCMakeRelease[x86] (Thread[#245,Execution worker Thread 3,5,main]) started.
+:app:buildCMakeRelease[x86] (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :app:buildCMakeRelease[x86]
+Caching disabled for task ':app:buildCMakeRelease[x86]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:buildCMakeRelease[x86]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: starting build
+C/C++: reading expected JSONs
+C/C++: done reading expected JSONs
+C/C++: executing build commands for targets that produce .so files or executables
+C/C++: evaluate miniconfig
+C/C++: no libraries
+Resolve mutations for :app:configureCMakeRelease[x86_64] (Thread[#245,Execution worker Thread 3,5,main]) started.
+:app:configureCMakeRelease[x86_64] (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :app:configureCMakeRelease[x86_64]
+Caching disabled for task ':app:configureCMakeRelease[x86_64]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:configureCMakeRelease[x86_64]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Start JSON generation. Platform version: 24 min SDK version: x86_64
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : rebuilding JSON C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86_64\android_gradle_build.json due to:
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : - no fingerprint file, will remove stale configuration folder
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : removing stale contents from 'C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86_64'
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : created folder 'C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86_64'
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : executing cmake @echo off
+"C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=24" ^
+  "-DANDROID_PLATFORM=android-24" ^
+  "-DANDROID_ABI=x86_64" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=x86_64" ^
+  "-DANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\x86_64" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\x86_64" ^
+  "-BC:\\Users\\Administrator\\fluffychat\\build\\.cxx\\release\\5r1ui4s4\\x86_64" ^
+  -GNinja ^
+  -Wno-dev ^
+  --no-warn-unused-cli ^
+  "-DCMAKE_BUILD_TYPE=release"
+
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : @echo off
+"C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\scripts" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=24" ^
+  "-DANDROID_PLATFORM=android-24" ^
+  "-DANDROID_ABI=x86_64" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=x86_64" ^
+  "-DANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\Administrator\\AppData\\Local\\Android\\sdk\\ndk\\28.2.13676358\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\Administrator\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\x86_64" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\Administrator\\fluffychat\\build\\app\\intermediates\\cxx\\release\\5r1ui4s4\\obj\\x86_64" ^
+  "-BC:\\Users\\Administrator\\fluffychat\\build\\.cxx\\release\\5r1ui4s4\\x86_64" ^
+  -GNinja ^
+  -Wno-dev ^
+  --no-warn-unused-cli ^
+  "-DCMAKE_BUILD_TYPE=release"
+
+Starting process 'command 'C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''. Working directory: C:\Users\Administrator\fluffychat\android\app Command: C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe -HC:\flutter\packages\flutter_tools\gradle\src\main\scripts -DCMAKE_SYSTEM_NAME=Android -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_SYSTEM_VERSION=24 -DANDROID_PLATFORM=android-24 -DANDROID_ABI=x86_64 -DCMAKE_ANDROID_ARCH_ABI=x86_64 -DANDROID_NDK=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_ANDROID_NDK=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358 -DCMAKE_TOOLCHAIN_FILE=C:\Users\Administrator\AppData\Local\Android\sdk\ndk\28.2.13676358\build\cmake\android.toolchain.cmake -DCMAKE_MAKE_PROGRAM=C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\ninja.exe -DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\obj\x86_64 -DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\obj\x86_64 -BC:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86_64 -GNinja -Wno-dev --no-warn-unused-cli -DCMAKE_BUILD_TYPE=release
+Successfully started process 'command 'C:\Users\Administrator\AppData\Local\Android\Sdk\cmake\3.22.1\bin\cmake.exe''
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Received process result: 0
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86_64\compile_commands.json.bin existed but not C:\Users\Administrator\fluffychat\build\.cxx\release\5r1ui4s4\x86_64\compile_commands.json
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : done executing cmake
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : JSON generation completed without problems
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Writing build model to C:\Users\Administrator\fluffychat\build\app\intermediates\cxx\release\5r1ui4s4\logs\x86_64\build_model.json
+Resolve mutations for :app:buildCMakeRelease[x86_64] (Thread[#245,Execution worker Thread 3,5,main]) started.
+:app:buildCMakeRelease[x86_64] (Thread[#245,Execution worker Thread 3,5,main]) started.
+
+> Task :app:buildCMakeRelease[x86_64]
+Caching disabled for task ':app:buildCMakeRelease[x86_64]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:buildCMakeRelease[x86_64]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: starting build
+C/C++: reading expected JSONs
+C/C++: done reading expected JSONs
+C/C++: executing build commands for targets that produce .so files or executables
+C/C++: evaluate miniconfig
+C/C++: no libraries
+Resolve mutations for :app:compileFlutterBuildRelease (Thread[#247,Execution worker Thread 5,5,main]) started.
+:app:compileFlutterBuildRelease (Thread[#247,Execution worker Thread 5,5,main]) started.
+
+> Task :app:compileFlutterBuildRelease
+Caching disabled for task ':app:compileFlutterBuildRelease' because:
+  Build cache is disabled
+  Caching has not been enabled for the task
+Task ':app:compileFlutterBuildRelease' is not up-to-date because:
+  Value of input property 'dartDefines' has changed for task ':app:compileFlutterBuildRelease'
+  Value of input property 'targetPath' has changed for task ':app:compileFlutterBuildRelease'
+  Value of input property 'treeShakeIcons' has changed for task ':app:compileFlutterBuildRelease'
+Starting process 'command 'C:\flutter\bin\flutter.bat''. Working directory: C:\Users\Administrator\fluffychat Command: C:\flutter\bin\flutter.bat --quiet assemble --no-version-check --depfile C:\Users\Administrator\fluffychat\build\app\intermediates\flutter\release/flutter_build.d --output C:\Users\Administrator\fluffychat\build\app\intermediates\flutter\release -dTargetFile=lib/main.dart -dTargetPlatform=android -dBuildMode=release -dTrackWidgetCreation=true -dFlavor= -dAndroidArchs=android-arm android-arm64 android-x64 -dMinSdkVersion=24 android_aot_bundle_release_android-arm android_aot_bundle_release_android-arm64 android_aot_bundle_release_android-x64
+Successfully started process 'command 'C:\flutter\bin\flutter.bat''
+"ar": 31 untranslated message(s).
+"az": 783 untranslated message(s).
+"be": 6 untranslated message(s).
+"bn": 763 untranslated message(s).
+"bo": 791 untranslated message(s).
+"ca": 125 untranslated message(s).
+"cs": 158 untranslated message(s).
+"da": 762 untranslated message(s).
+"el": 715 untranslated message(s).
+"eo": 514 untranslated message(s).
+"es": 81 untranslated message(s).
+"eu": 99 untranslated message(s).
+"fa": 126 untranslated message(s).
+"fi": 172 untranslated message(s).
+"fil": 627 untranslated message(s).
+"he": 590 untranslated message(s).
+"hi": 774 untranslated message(s).
+"hr": 148 untranslated message(s).
+"hu": 199 untranslated message(s).
+"ia": 777 untranslated message(s).
+"id": 13 untranslated message(s).
+"ie": 621 untranslated message(s).
+"it": 119 untranslated message(s).
+"ja": 237 untranslated message(s).
+"ka": 661 untranslated message(s).
+"kab": 273 untranslated message(s).
+"ko": 231 untranslated message(s).
+"la": 758 untranslated message(s).
+"lt": 413 untranslated message(s).
+"lv": 11 untranslated message(s).
+"nb": 1 untranslated message(s).
+"nl": 6 untranslated message(s).
+"pl": 54 untranslated message(s).
+"pt": 769 untranslated message(s).
+"pt_BR": 158 untranslated message(s).
+"pt_PT": 434 untranslated message(s).
+"ro": 434 untranslated message(s).
+"ru": 6 untranslated message(s).
+"sk": 582 untranslated message(s).
+"sl": 701 untranslated message(s).
+"sq": 791 untranslated message(s).
+"sr": 529 untranslated message(s).
+"sv": 57 untranslated message(s).
+"ta": 43 untranslated message(s).
+"te": 788 untranslated message(s).
+"th": 744 untranslated message(s).
+"tr": 258 untranslated message(s).
+"uk": 90 untranslated message(s).
+"uz": 149 untranslated message(s).
+"vi": 658 untranslated message(s).
+"yue": 735 untranslated message(s).
+To see a detailed report, use the untranslated-messages-file 
+option in the l10n.yaml file:
+untranslated-messages-file: desiredFileName.txt
+<other option>: <other selection> 
+
+
+This will generate a JSON format file containing all messages that 
+need to be translated.
+Terminate batch job (Y/N)? 
+^C

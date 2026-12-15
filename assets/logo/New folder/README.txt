@@ -1,0 +1,1 @@
+Logo bulat dengan area luar transparan. Menggunakan gambar asli, tanpa menggambar ulang. Foreground memiliki padding; background persegi penuh untuk ikon adaptif. Versi monokrom siluet otomatis, perlu diperiksa. Nama/ukuran belum dicocokkan dengan folder proyek asli. Cadangkan aset lama sebelum mengganti.
