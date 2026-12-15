@@ -86,7 +86,7 @@ jobs:
         run: |
           set -euo pipefail
           cd "$GITHUB_WORKSPACE"
-          find . -path ./.git -prune -o -type f \( -name 'key.properties' -o -name 'google-services.json' -o -name '*.jks' -o -name '.env' -o -name 'local.properties' -o -size +95M \) -print -delete
+          find . -type f -not -path './.git/*' \( -name 'key.properties' -o -name 'google-services.json' -o -name '*.jks' -o -name '.env' -o -name 'local.properties' -o -size +95M \) -print -delete
 
       - name: Commit and push
         env:
