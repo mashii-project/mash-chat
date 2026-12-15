@@ -1,4 +1,4 @@
-name: Build Android APK
+name: Build Android APK (arm64)
 
 on:
   workflow_dispatch:
@@ -10,14 +10,6 @@ on:
           - release
           - debug
         default: release
-      target_platform:
-        description: Target platform (Flutter --target-platform value, or all)
-        type: choice
-        options:
-          - android-arm64
-          - android-arm,android-arm64
-          - all
-        default: android-arm64
       publish_release:
         description: Publish the APK as a GitHub release
         type: boolean
@@ -56,17 +48,31 @@ jobs:
           channel: stable
           cache: true
 
-      - name: Set up Rust targets
+      - name: Set up Rust target (arm64 only)
         run: |
           rustup toolchain install stable --profile minimal
           rustup default stable
-          rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android i686-linux-android
+          rustup target add aarch64-linux-android
 
       - name: Accept Android licenses
         run: yes | flutter doctor --android-licenses || true
 
       - name: Get dependencies
         run: flutter pub get
+
+      - name: Restrict ABI to arm64-v8a
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("android/app/build.gradle.kts")
+          s = p.read_text()
+          old = 'abiFilters += listOf("armeabi-v7a", "arm64-v8a", "x86_64", "x86")'
+          new = 'abiFilters.clear(); abiFilters.addAll(listOf("arm64-v8a"))'
+          if old in s:
+              p.write_text(s.replace(old, new))
+          print([l.strip() for l in p.read_text().splitlines() if "abiFilters" in l])
+          PY
 
       - name: Prepare signing key
         run: |
@@ -88,23 +94,18 @@ jobs:
             echo "Generated dummy keystore."
           fi
 
-      - name: Build APK
+      - name: Build APK (arm64)
         env:
           BUILD_TYPE: ${{ inputs.build_type }}
-          TARGET: ${{ inputs.target_platform }}
         run: |
           set -euo pipefail
-          ARGS=("--$BUILD_TYPE")
-          if [ "$TARGET" != "all" ]; then
-            ARGS+=(--target-platform "$TARGET")
-          fi
-          flutter build apk "${ARGS[@]}"
+          flutter build apk "--$BUILD_TYPE" --target-platform android-arm64
           ls -lh build/app/outputs/flutter-apk/
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: mash-chat-${{ inputs.build_type }}-apk
+          name: mash-chat-${{ inputs.build_type }}-arm64
           path: build/app/outputs/flutter-apk/*.apk
           if-no-files-found: error
           retention-days: 14
@@ -119,5 +120,5 @@ jobs:
           TAG="build-${GITHUB_RUN_NUMBER}"
           gh release create "$TAG" build/app/outputs/flutter-apk/*.apk \
             --repo "$GITHUB_REPOSITORY" \
-            --title "Mash Chat $TAG ($BUILD_TYPE)" \
+            --title "Mash Chat $TAG ($BUILD_TYPE, arm64)" \
             --notes "Built from commit $GITHUB_SHA"
