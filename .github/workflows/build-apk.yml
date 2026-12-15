@@ -96,7 +96,7 @@ jobs:
             } > android/key.properties
             echo "Using release keystore from secrets."
           elif [ ! -f android/app/dummy.keystore ]; then
-            keytool -genkeypair -keystore android/app/dummy.keystore \
+            keytool -genkeypair -storetype JKS -keystore android/app/dummy.keystore \
               -alias dummyAlias -keyalg RSA -keysize 2048 -validity 10000 \
               -storepass dummyStorePassword -keypass dummyPassword \
               -dname "CN=Mash Chat"
