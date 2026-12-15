@@ -7,6 +7,7 @@ import 'dart:convert';
 
 import 'package:fluffychat/config/setting_keys.dart';
 import 'package:fluffychat/pages/intro/intro_page.dart';
+import 'package:fluffychat/pages/mash_sign_up/mash_sign_up_page.dart';
 import 'package:fluffychat/pages/sign_in/view_model/model/public_homeserver_data.dart';
 import 'package:fluffychat/utils/localized_exception_extension.dart';
 import 'package:fluffychat/utils/matrix_sdk_extensions/oidc_session_json_extension.dart';
@@ -120,11 +121,8 @@ class _IntroPagePresenterState extends State<IntroPagePresenter> {
       return;
     }
 
-    connectToHomeserverFlow(
-      PublicHomeserverData(name: presetHomeserver),
-      context,
-      (snapshot) {},
-      true,
+    Navigator.of(context).push(
+      MaterialPageRoute(builder: (_) => const MashSignUpPage()),
     );
   }
 
