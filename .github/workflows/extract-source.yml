@@ -1,0 +1,104 @@
+name: Extract source from release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag that holds the split archive
+        required: true
+        default: source
+      archive:
+        description: Name of the final .zip part
+        required: true
+        default: fluffychat.zip
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Free up disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - name: Download split archive from release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          ARCHIVE: ${{ inputs.archive }}
+        run: |
+          set -euo pipefail
+          BASE="${ARCHIVE%.zip}"
+          mkdir -p "$RUNNER_TEMP/archive"
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "${BASE}.*" --dir "$RUNNER_TEMP/archive"
+          ls -lh "$RUNNER_TEMP/archive"
+
+      - name: Merge split parts into one zip
+        env:
+          ARCHIVE: ${{ inputs.archive }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/archive"
+          zip -s 0 "$ARCHIVE" --out "$RUNNER_TEMP/combined.zip"
+          cd "$GITHUB_WORKSPACE"
+          rm -rf "$RUNNER_TEMP/archive"
+          df -h /
+
+      - name: Extract (skip build output and VCS metadata)
+        run: |
+          set -uo pipefail
+          mkdir -p "$RUNNER_TEMP/extracted"
+          set +e
+          unzip -q "$RUNNER_TEMP/combined.zip" -d "$RUNNER_TEMP/extracted" \
+            -x '*/.git/*' '.git/*' '*/.github/*' '.github/*' \
+               '*/build/*' 'build/*' '*/.dart_tool/*' '.dart_tool/*' \
+               '*/.gradle/*' '.gradle/*' '*/.cxx/*' '*/.idea/*' \
+               '*.apk' '*.aab'
+          status=$?
+          set -e
+          if [ "$status" -gt 1 ]; then exit "$status"; fi
+          rm -f "$RUNNER_TEMP/combined.zip"
+          du -sh "$RUNNER_TEMP/extracted"
+
+      - name: Copy files into the repository
+        run: |
+          set -euo pipefail
+          shopt -s dotglob nullglob
+          cd "$RUNNER_TEMP/extracted"
+          entries=(*)
+          if [ "${#entries[@]}" -eq 1 ] && [ -d "${entries[0]}" ]; then
+            SRC="$PWD/${entries[0]}"
+          else
+            SRC="$PWD"
+          fi
+          echo "Source root: $SRC"
+          rsync -a --exclude='.git/' --exclude='.github/' "$SRC"/ "$GITHUB_WORKSPACE"/
+          rm -rf "$RUNNER_TEMP/extracted"
+
+      - name: Remove secrets and files over 95 MB
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          find . -path ./.git -prune -o -type f \( -name 'key.properties' -o -name 'google-services.json' -o -name '*.jks' -o -name '.env' -o -name 'local.properties' -o -size +95M \) -print -delete
+
+      - name: Commit and push
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo 'Nothing to commit.'
+          else
+            git commit -m "Extract source from release $TAG"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
