@@ -1,0 +1,123 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_type:
+        description: Build type
+        type: choice
+        options:
+          - release
+          - debug
+        default: release
+      target_platform:
+        description: Target platform (Flutter --target-platform value, or all)
+        type: choice
+        options:
+          - android-arm64
+          - android-arm,android-arm64
+          - all
+        default: android-arm64
+      publish_release:
+        description: Publish the APK as a GitHub release
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+      KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+      KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+      STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Read Flutter version from .fvmrc
+        id: fvm
+        run: echo "version=$(jq -r '.flutter' .fvmrc | tr -d '\r')" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ steps.fvm.outputs.version }}
+          channel: stable
+          cache: true
+
+      - name: Set up Rust targets
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android i686-linux-android
+
+      - name: Accept Android licenses
+        run: yes | flutter doctor --android-licenses || true
+
+      - name: Get dependencies
+        run: flutter pub get
+
+      - name: Prepare signing key
+        run: |
+          set -euo pipefail
+          if [ -n "${KEYSTORE_BASE64:-}" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > android/app/release.keystore
+            {
+              echo "keyAlias=$KEY_ALIAS"
+              echo "keyPassword=$KEY_PASSWORD"
+              echo "storeFile=release.keystore"
+              echo "storePassword=$STORE_PASSWORD"
+            } > android/key.properties
+            echo "Using release keystore from secrets."
+          elif [ ! -f android/app/dummy.keystore ]; then
+            keytool -genkeypair -keystore android/app/dummy.keystore \
+              -alias dummyAlias -keyalg RSA -keysize 2048 -validity 10000 \
+              -storepass dummyStorePassword -keypass dummyPassword \
+              -dname "CN=Mash Chat"
+            echo "Generated dummy keystore."
+          fi
+
+      - name: Build APK
+        env:
+          BUILD_TYPE: ${{ inputs.build_type }}
+          TARGET: ${{ inputs.target_platform }}
+        run: |
+          set -euo pipefail
+          ARGS=("--$BUILD_TYPE")
+          if [ "$TARGET" != "all" ]; then
+            ARGS+=(--target-platform "$TARGET")
+          fi
+          flutter build apk "${ARGS[@]}"
+          ls -lh build/app/outputs/flutter-apk/
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mash-chat-${{ inputs.build_type }}-apk
+          path: build/app/outputs/flutter-apk/*.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Publish GitHub release
+        if: ${{ inputs.publish_release }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD_TYPE: ${{ inputs.build_type }}
+        run: |
+          set -euo pipefail
+          TAG="build-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" build/app/outputs/flutter-apk/*.apk \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Mash Chat $TAG ($BUILD_TYPE)" \
+            --notes "Built from commit $GITHUB_SHA"
